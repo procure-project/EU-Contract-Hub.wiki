@@ -2,18 +2,21 @@
 
 ## 1. Access EU Contract Hub
 Visit [EU Contract Hub](https://procure.linkeddata.es/). It will ask for your authentication credentials. Afterwards, a prompt is displayed to select tenants.
-![Tenant Selection Image](https://github.com/alvarodelser/EU-Contract-Hub/raw/main/img/wiki/tenant_selection.png)
+![Tenant Selection Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/raw/main/img/wiki/tenant_selection.png)
 ## 2. Tenants
 Tenants are user sessions. The global tenant is the one containing already created dashboards and visualizations - select the global tenant.
 
 ## 3. Homepage
 You will be brought to the homepage. On the top right, a menu on user options can be opened. Here you can change tenants in case you did not select the global one and reset your password. Please change the given password first.
+![Main Menu Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/main_menu.png)
 
 ## 4. Main Menu
 After doing so we can access the main menu on the top left:
+![UserMenu Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/user_selection.png)
 
 ## 5. Main Tabs
 In this menu we can select two main tabs:
+https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/main_menu.png
 
 ### 5.1. Dashboards
 This tab will allow you to select one of the two available dashboards:
