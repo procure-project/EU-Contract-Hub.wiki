@@ -4,7 +4,7 @@
 Visit [EU Contract Hub](https://procure.linkeddata.es/). It will ask for your authentication credentials. Afterwards, a prompt is displayed to select tenants.
 ![Tenant Selection Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/raw/main/img/wiki/tenant_selection.png)
 ## 2. Tenants
-Tenants are user sessions. The global tenant is the one containing already created dashboards and visualizations - select the global tenant.
+Tenants are user sessions. The global tenant is the one containing already created dashboards and visualizations - select the global tenant. If you need to change tenants after this point, access the user options on the top right and select "switch tenants".
 
 ## 3. Homepage
 You will be brought to the homepage. On the top right, a menu on user options can be opened. Here you can change tenants in case you did not select the global one and reset your password. Please change the given password first.
@@ -18,7 +18,7 @@ After doing so we can access the main menu on the top left:
 In this menu we can select two main tabs:
 
 ### 5.1. Dashboards
-This tab will allow you to select one of the two available dashboards:
+This tab will allow you to select one of the two available dashboards. If no dashboards are displayed you are likely in the private tenant (see section 2).
 ![Dashboard Menu Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/dashboards_menu.png)
 
 - **ProCure Spot Dashboard**: Provides data referring to procurement contracts.
