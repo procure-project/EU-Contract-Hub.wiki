@@ -2,7 +2,7 @@
 
 ## 1. Access EU Contract Hub
 Visit [EU Contract Hub](https://procure.linkeddata.es/). It will ask for your authentication credentials. Afterwards, a prompt is displayed to select tenants.
-![Tenant Selection](https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/tenant_selection.png)
+![Image Alt Text](/img/wiki/tenant_selection.png)
 ## 2. Tenants
 Tenants are user sessions. The global tenant is the one containing already created dashboards and visualizations - select the global tenant.
 
