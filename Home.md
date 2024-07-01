@@ -46,7 +46,21 @@ By selecting the plus icon on a subset of fields, the displayed contracts will a
 Finally, there is a possibility to create custom visualizations, though the process is more involved. For this, you may switch to the private tenant, where edit permissions are enabled. There, the previous dashboards are not available. To start editing visualizations, an index pattern must be created first. We will detail this process more in the future but in essence:
 
 1. An index pattern must be created (Dashboards Management -> Index Patterns). The index names to select are “procure” (for contracts) or “oecd-eurostat” (for statistics). After creating one, you may proceed to create visualizations (In the Visualize tab) and dashboards. A selection of visualizations is natively available, they involve selecting the index pattern created and then the x-field and y-fields in a user interface. Remember to save it before exiting (both the visualization and the dashboard).
-![Index Pattern Creation Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/index_pattern.png)
-![Visualizations Menu Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/visualizations.png)
-![Graph Types Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/graph_types.png)
-![Visualization Creation Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/blob/main/img/wiki/visualization_creation.png)
+![Index Pattern Creation Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/raw/main/img/wiki/index_pattern.png)
+*Index Pattern Creation*
+
+---
+
+![Visualizations Menu Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/raw/main/img/wiki/visualizations.png)
+*Visualizations Menu*
+
+---
+
+![Graph Types Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/raw/main/img/wiki/graph_types.png)
+*Graph Types*
+
+---
+
+![Visualization Creation Screenshot](https://github.com/alvarodelser/EU-Contract-Hub/raw/main/img/wiki/visualization_creation.png)
+*Visualization Creation*
+
