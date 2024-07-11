@@ -11,7 +11,7 @@ The ProCure Spot Dashboard focuses on contract-related information, providing de
 
 - **Contract Information:** Comprehensive details on public procurement contracts.
 - **Interactive Visualizations:** Visualizations that allow users to interact by selecting zones, which dynamically update the displayed data.
-- **Filters and DQL:** The amount of data displayed can be adjusted using filters and the [Query Language](Query-Language-and-Common-Queries.md) (DQL).
+- **Filters and DQL:** The amount of data displayed can be adjusted using filters and the [Query Language](Query-Language-and-Common-Queries) (DQL).
 
 ## Statistics Dashboard
 
@@ -25,7 +25,7 @@ The Statistics Dashboard offers a broader view of domain statistics, focusing on
 
 ## Using Filters and DQL
 
-Both dashboards leverage filters and the query language to help you refine your data analysis. You can learn more about using these features on the [Filters](Filters.md) and [Query Language and Common Queries](Query-Language-and-Common-Queries.md) pages.
+Both dashboards leverage filters and the query language to help you refine your data analysis. You can learn more about using these features on the [Filters](Filters) and [Query Language and Common Queries](Query-Language-and-Common-Queries) pages.
 
 ## Creating a Dashboard
 
