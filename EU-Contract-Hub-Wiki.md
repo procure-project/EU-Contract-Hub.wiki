@@ -9,5 +9,4 @@ Welcome to the EU Contract Hub Wiki! This tool is based on OpenSearch and is des
 3. [Query Language and Common Queries](Query-Language-and-Common-Queries)
 4. [Tenants](Tenants)
 5. [Visualizations](Visualizations)
-6. [Interactive Visualizations](Interactive-Visualizations)
-7. [Discover Tab: Adding Fields and Sorting Them](Discover-Tab-Adding-Fields-and-Sorting-Them)
+6. [Discover Tab](Discover-Tab)
