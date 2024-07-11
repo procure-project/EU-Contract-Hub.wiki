@@ -17,4 +17,4 @@ Dashboards provide a visual overview of your data through various widgets such a
 - **Edit Widget Settings:** Click the settings icon on a widget to edit its properties.
 - **Resize and Move Widgets:** Drag the edges of a widget to resize it or drag the widget itself to move it around the dashboard.
 
-[Back to Home](Home.md)
+[Back to Home](Home)
