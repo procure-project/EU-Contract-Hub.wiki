@@ -11,16 +11,13 @@ The Query Language allows you to perform more advanced searches. Here, you'll fi
 2. **Operators:** Use operators like `AND`, `OR`, `NOT` to combine search terms.
 3. **Values:** Enter the value you are looking for.
 
-Example:
-
 ## Common Queries
 
 - **High-Value Contracts:** `contract_value:>1000000`
 - **Contracts by Country:** `country:"Germany"`
 - **Date Range:** `contract_date:[2023-01-01 TO 2023-12-31]`
 
-
-### Examples of Boolean Operators
+### Boolean Operators
 
 DQL uses boolean operators to refine the data:
 - **AND:** Both conditions must be true.
@@ -32,6 +29,32 @@ DQL uses boolean operators to refine the data:
 - **High-Value Contracts in Germany:** `contract_value:>1000000 AND country:"Germany"`
 - **Contracts in Germany or France:** `country:"Germany" OR country:"France"`
 - **Contracts Excluding Small Values:** `NOT contract_value:<1000`
+
+### Wildcards and Quotation Marks
+
+#### Wildcards
+
+Wildcards allow you to search for data that matches a pattern rather than a specific term.
+
+- **Asterisk (*):** Represents zero or more characters.
+- **Question Mark (?):** Represents a single character.
+
+##### Examples
+
+- **Any Contract Value:** `contract_value:*`
+- **Country Names Starting with 'G':** `country:G*`
+- **Specific Character Length:** `country:Ge?many` (matches "Germany" and "Gemany")
+
+#### Quotation Marks
+
+Quotation marks are used to search for exact phrases or terms.
+
+- **Exact Match:** Use double quotes (`"`) to specify an exact phrase.
+
+##### Examples
+
+- **Exact Country Name:** `country:"Germany"`
+- **Exact Contract Description:** `description:"healthcare services"`
 
 
 [Back to Home](Home)
