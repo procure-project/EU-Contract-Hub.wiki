@@ -104,8 +104,5 @@ Filters allow you to narrow down the data displayed in your visualizations. With
 2. **Edit Filters:** Modify existing filters by clicking on them and changing the criteria.
 3. **Save Filters:** Filters applied in the editor can be saved along with the visualization, ensuring consistency when the visualization is added to a dashboard.
 
-## Summary
-
-Visualizations in OpenSearch are powerful tools for data analysis. By understanding the various types of visualizations available, how to create them, and how to apply filters, you can effectively explore and interpret your data.
 
 [Back to Home](Home)
