@@ -71,8 +71,4 @@ The EU Contract Hub provides a variety of fields to help analyze public procurem
 - **Null Value:** -1
 - **Description:** The monetary value of the procurement, with a default value of -1 if not specified.
 
-## Summary
-
-These fields are critical for categorizing and analyzing procurement data. Understanding the type and purpose of each field helps in creating accurate visualizations and extracting meaningful insights from the data.
-
 [Back to Home](Home)
