@@ -1,4 +1,4 @@
-# Discover Tab: Adding Fields and Sorting Them
+# Discover Tab
 
 The Discover tab allows you to explore your data in a tabular format.
 
