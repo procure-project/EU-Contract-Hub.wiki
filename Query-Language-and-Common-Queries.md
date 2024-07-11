@@ -19,4 +19,19 @@ Example:
 - **Contracts by Country:** `country:"Germany"`
 - **Date Range:** `contract_date:[2023-01-01 TO 2023-12-31]`
 
+
+### Examples of Boolean Operators
+
+DQL uses boolean operators to refine the data:
+- **AND:** Both conditions must be true.
+- **OR:** At least one condition must be true.
+- **NOT:** Excludes data that meets the condition.
+
+### Boolean Operators Examples
+
+- **High-Value Contracts in Germany:** `contract_value:>1000000 AND country:"Germany"`
+- **Contracts in Germany or France:** `country:"Germany" OR country:"France"`
+- **Contracts Excluding Small Values:** `NOT contract_value:<1000`
+
+
 [Back to Home](Home)
