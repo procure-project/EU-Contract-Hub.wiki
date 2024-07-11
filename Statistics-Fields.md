@@ -134,8 +134,5 @@ The EU Contract Hub includes a variety of additional fields to support comprehen
 - **Type:** Long
 - **Description:** Year the data was recorded or pertains to.
 
-## Summary
-
-These fields support detailed analysis of various demographic, economic, and health-related metrics. Understanding the type and purpose of each field helps in creating accurate visualizations and extracting meaningful insights from the data.
 
 [Back to Home](Home)
