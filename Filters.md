@@ -16,19 +16,6 @@ Filters allow you to narrow down the data to only what is relevant to your analy
 
 Filters are automatically added when selecting a zone in a visualization. These filters are shown on top of the dashboard and can be removed if needed. This interaction helps in dynamically updating the displayed data in dashboards or the Discover table.
 
-### Examples of Boolean Operators
-
-Filters use boolean operators to refine the data:
-- **AND:** Both conditions must be true.
-- **OR:** At least one condition must be true.
-- **NOT:** Excludes data that meets the condition.
-
-### Boolean Operators Examples
-
-- **High-Value Contracts in Germany:** `contract_value:>1000000 AND country:"Germany"`
-- **Contracts in Germany or France:** `country:"Germany" OR country:"France"`
-- **Contracts Excluding Small Values:** `NOT contract_value:<1000`
-
 ## Managing Filters
 
 - **Add a New Filter:** Click the 'Add Filter' button and set the criteria.
