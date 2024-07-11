@@ -4,8 +4,8 @@ Welcome to the EU Contract Hub Wiki! This tool is based on OpenSearch and is des
 
 ## Table of Contents
 
-1. [Filters](Filters.md)
-2. [Dashboards](Dashboards.md)
+1. [Filters](Filters)
+2. [Dashboards](Dashboards)
 3. [Query Language and Common Queries](Query-Language-and-Common-Queries.md)
 4. [Tenants](Tenants.md)
 5. [Visualizations](Visualizations.md)
