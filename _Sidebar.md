@@ -6,7 +6,7 @@
 - [Search](search)
 
 ## Dashboards
-- [Overview](dashboards/overview)
+- [Overview](dashboards/main)
 - [Analytics](dashboards/analytics)
 - [Monitoring](dashboards/monitoring)
 - [Maps](dashboards/maps)
