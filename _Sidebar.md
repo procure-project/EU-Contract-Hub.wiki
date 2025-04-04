@@ -1,39 +1,43 @@
-# EU Contract Hub Documentation
+# Navigation
 
-## Getting Started
 - [Home](Home)
 - [Getting Started](getting-started)
 - [Search](search)
 
 ## Dashboards
-- [Overview](dashboards/overview)
-- [Analytics](dashboards/analytics)
-- [Monitoring](dashboards/monitoring)
-- [Maps](dashboards/maps)
-- [Charts](dashboards/charts)
-- [Tables](dashboards/tables)
-- [Reports](dashboards/reports)
+- [Overview](dashboards_overview)
+- [Analytics](dashboards_analytics)
+- [Monitoring](dashboards_monitoring)
+- [Maps](dashboards_maps)
+- [Charts](dashboards_charts)
+- [Tables](dashboards_tables)
+- [Reports](dashboards_reports)
+- [Procurement](dashboards_procurement)
 
 ## Analysis
-- [Maps](analysis/maps)
-- [Charts](analysis/charts)
-- [Tables](analysis/tables)
-- [Reports](analysis/reports)
+- [Maps](analysis_maps)
+- [Charts](analysis_charts)
+- [Tables](analysis_tables)
+- [Reports](analysis_reports)
 
 ## OpenSearch
-- [Fields](opensearch/fields)
-- [DQL](opensearch/dql)
-- [Filters](opensearch/filters)
-- [Aggregations](opensearch/aggregations)
-- [Sorting](opensearch/sorting)
-- [Pagination](opensearch/pagination)
+- [Fields](opensearch_fields)
+- [DQL](opensearch_dql)
+- [Filters](opensearch_filters)
+- [Aggregations](opensearch_aggregations)
+- [Sorting](opensearch_sorting)
+- [Pagination](opensearch_pagination)
 
 ## Procurement
-- [Contracts](procurement/contracts)
-- [Tenders](procurement/tenders)
-- [Awards](procurement/awards)
+- [Contracts](procurement_contracts)
+- [Tenders](procurement_tenders)
+- [Awards](procurement_awards)
 
 ## Technical
-- [Architecture](technical/architecture)
-- [Deployment](technical/deployment)
-- [Monitoring](technical/monitoring) 
+- [Architecture](technical_architecture)
+- [API](technical_api)
+- [Deployment](technical_deployment)
+- [Monitoring](technical_monitoring)
+
+## Support
+- [Support Center](support) 
