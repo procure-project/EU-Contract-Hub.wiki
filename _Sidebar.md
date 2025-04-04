@@ -6,35 +6,34 @@
 - [Search](search)
 
 ## Dashboards
-- [Overview](dashboards_overview)
-- [Main](dashboards_main)
-- [Analytics](dashboards_analytics)
-- [Monitoring](dashboards_monitoring)
-- [Maps](dashboards_maps)
-- [Charts](dashboards_charts)
-- [Tables](dashboards_tables)
-- [Reports](dashboards_reports)
+- [Overview](dashboards/overview)
+- [Analytics](dashboards/analytics)
+- [Monitoring](dashboards/monitoring)
+- [Maps](dashboards/maps)
+- [Charts](dashboards/charts)
+- [Tables](dashboards/tables)
+- [Reports](dashboards/reports)
 
 ## Analysis
-- [Maps](analysis_maps)
-- [Charts](analysis_charts)
-- [Tables](analysis_tables)
-- [Reports](analysis_reports)
+- [Maps](analysis/maps)
+- [Charts](analysis/charts)
+- [Tables](analysis/tables)
+- [Reports](analysis/reports)
 
 ## OpenSearch
-- [Fields](opensearch_fields)
-- [DQL](opensearch_dql)
-- [Filters](opensearch_filters)
-- [Aggregations](opensearch_aggregations)
-- [Sorting](opensearch_sorting)
-- [Pagination](opensearch_pagination)
+- [Fields](opensearch/fields)
+- [DQL](opensearch/dql)
+- [Filters](opensearch/filters)
+- [Aggregations](opensearch/aggregations)
+- [Sorting](opensearch/sorting)
+- [Pagination](opensearch/pagination)
 
 ## Procurement
-- [Contracts](procurement_contracts)
-- [Tenders](procurement_tenders)
-- [Awards](procurement_awards)
+- [Contracts](procurement/contracts)
+- [Tenders](procurement/tenders)
+- [Awards](procurement/awards)
 
 ## Technical
-- [Architecture](technical_architecture)
-- [Deployment](technical_deployment)
-- [Monitoring](technical_monitoring) 
+- [Architecture](technical/architecture)
+- [Deployment](technical/deployment)
+- [Monitoring](technical/monitoring) 
