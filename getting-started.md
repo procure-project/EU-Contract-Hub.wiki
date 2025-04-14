@@ -8,7 +8,7 @@
 
 ### The Procure Project
 - Project Background
-- Objectives and Scope
+- Objectives and Scopea
 - Key Stakeholders
 - Website
 
