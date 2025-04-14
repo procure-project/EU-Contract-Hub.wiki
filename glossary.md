@@ -5,15 +5,15 @@ This glossary provides definitions for key terms used throughout the EU Contract
 
 ### Aggregation
 _Definition_: Process of analyzing and summarizing data to produce statistical results or metrics.  
-_See also_: [OpenSearch Aggregations](opensearch-aggregations.md)
+_See also_: [[opensearch-aggregations]]
 
 ### Area Chart
 _Definition_: Visualization showing trends over time with filled areas, useful for cumulative or comparative analysis.  
-_See also_: [OpenSearch Visualizations](opensearch-visualizations.md)
+_See also_: [[opensearch-visualizations]]
 
 ### Award Criteria
 _Definition_: The set of rules and metrics used to evaluate and select winning tenders in procurement procedures. Can be based on lowest price or most economically advantageous tender (MEAT).  
-_See also_: [Procurement Procedures](procurement-procedures.md)
+_See also_: [[procurement-procedures]]
 
 ### Bar Chart
 _Definition_: Visualization using rectangular bars to compare categories or show distributions.  
@@ -225,12 +225,12 @@ _See also_: [Data Sources Guide](technical-data.md)
 
 ### Term Query
 _Definition_: Query type that looks for exact matches in keyword fields.  
-_See also_: [OpenSearch Query Syntax](opensearch-query-syntax.md)
+_See also_: [[opensearch-query-syntax]]
 
 ### Threshold Values
 _Definition_: Financial limits determining whether EU public procurement rules apply to specific contracts.  
-_See also_: [Value Thresholds Guide](procurement-thresholds.md)
+_See also_: [[procurement-thresholds]]
 
 ### Visualization
 _Definition_: Graphical representation of procurement data, including charts, graphs, and maps.  
-_See also_: [OpenSearch Visualizations](opensearch-visualizations.md)
+_See also_: [[opensearch-visualizations]]
