@@ -1,78 +1,150 @@
 # Data Explorer Dashboard
 
 ## Overview
-- Purpose: Detailed contract data exploration and analysis
-- Scope: Individual contract information and attributes
-- Data Source: TED (Tenders Electronic Daily)
+The Data Explorer provides powerful search and analysis capabilities for detailed examination of individual procurement contracts. This dashboard helps procurement professionals:
+
+- Search and filter through over 1.6 million contracts
+- Customize data views for specific analysis needs
+- Access detailed contract information and translations
+- Create complex queries for procurement research
+
+All data is sourced from TED (Tenders Electronic Daily) with daily updates.
 
 ## Visualization Components
 
 ### 1. Results Table
 #### Description
-Interactive table displaying contract search results with customizable fields.
+Interactive data table providing detailed contract information with customizable columns and powerful sorting capabilities.
 
 #### Technical Specification
-- **Type:** Data table
-- **Encoding:**
-  - Columns: Selected fields
-  - Rows: Contract records
-  - Sort: Multiple fields
-  - Filter: Field-specific
-- **Data Range:** 2017-present
-- **Update Frequency:** Daily
-- **Default Fields:** 12 core attributes
+- **Visualization Type:** Interactive data table
+- **Data Display:**
+  - Rows: Individual contract records
+  - Columns: Customizable field selection
+  - Sorting: Multi-column capability
+  - Filtering: Field-specific criteria
+- **Time Coverage:** 2017-present
+- **Update Schedule:** Daily updates
+
+#### Default Fields
+1. **Contract Basics:**
+   - Title (with English translation)
+   - Description (with English translation)
+   - Contract monetary value
+   - Contract nature (Works/Supplies/Services)
+   - Dispatch date
+
+2. **Classification:**
+   - CPV code and description
+   - Procurement type and route
+   - Number of lots
+
+3. **Authority Information:**
+   - Contracting authority name
+   - Authority contact details
 
 #### Interactivity
-- Column selection
-- Sorting options
-- Filter application
-- Row selection
-
-#### Use Case
-Detailed contract analysis and comparison across multiple attributes.
+- Column selection and reordering
+- Multi-column sorting
+- Advanced filtering options
+- Row-level detail expansion
 
 ### 2. Field Selection Panel
 #### Description
-Interactive panel for managing displayed fields and their properties.
+Customization panel for managing visible fields and their display properties, allowing focused analysis of specific contract aspects.
 
 #### Technical Specification
-- **Type:** Configuration panel
-- **Encoding:**
-  - Groups: Field categories
-  - Toggles: Field visibility
-  - Order: Drag-and-drop
-  - Properties: Field attributes
-- **Available Fields:** 30+ attributes
-- **Categories:** Core, Healthcare, Authority, Contact
+- **Visualization Type:** Configuration interface
+- **Organization:**
+  - Field categories
+  - Visibility toggles
+  - Drag-and-drop ordering
+  - Property controls
+- **Field Categories:** Core, Healthcare, Authority, Contact
+
+#### Available Optional Fields
+1. **Healthcare-Specific:**
+   - Healthcare indicator flag
+   - Healthcare authority class
+   - Healthcare-specific CPV codes
+   - Critical services indicators
+
+2. **Authority Details:**
+   - Activity type
+   - Full address (Country, Town, NUTS3)
+   - Authority classification
+   - Contact information
+   - National ID
+
+3. **Technical Fields:**
+   - Document identifiers
+   - Source indices
+   - Processing dates
+   - Data source indicators
 
 #### Interactivity
-- Field toggling
-- Order adjustment
-- Property modification
-- Category filtering
-
-#### Use Case
-Customizing the view to focus on specific contract aspects or analysis needs.
+- Field visibility toggles
+- Category-based filtering
+- Display order customization
+- Property adjustments
 
 ### 3. Filter Management Panel
 #### Description
-Interactive panel for creating and managing search filters.
+Advanced search interface for creating and combining complex filter conditions to identify specific contract sets.
 
 #### Technical Specification
-- **Type:** Filter configuration
-- **Encoding:**
-  - Fields: Filterable attributes
-  - Operators: Comparison types
-  - Values: Filter criteria
-  - Groups: Filter combinations
-- **Filter Types:** Text, numeric, date, boolean
-- **Operators:** Equals, contains, range, etc.
+- **Visualization Type:** Filter builder interface
+- **Components:**
+  - Field selector
+  - Operator chooser
+  - Value input
+  - Filter group manager
+- **Query Types:**
+  - Text-based search
+  - Numeric comparisons
+  - Date ranges
+  - Boolean conditions
+
+#### Filter Categories
+1. **Text Filters:**
+   - Contains
+   - Exact match
+   - Starts/ends with
+   - Regular expressions
+
+2. **Numeric Filters:**
+   - Exact values
+   - Ranges
+   - Greater/less than
+   - Logarithmic scales
+
+3. **Date Filters:**
+   - Specific dates
+   - Date ranges
+   - Relative periods
+   - Custom intervals
 
 #### Interactivity
-- Filter creation
-- Combination management
-- Value adjustment
-- Group organization
+- Filter creation and editing
+- Group management
+- Value range adjustment
+- Complex query building
 
-#### Use Case
-Creating complex search queries to isolate specific contract subsets.
+## Additional Features
+### Export Capabilities
+- Custom field selection
+- Multiple export formats
+- Filtered dataset export
+- Query saving and sharing
+
+### Search Tools
+- Free-text search
+- Field-specific queries
+- Advanced DQL support
+- Saved search management
+
+## Additional Resources
+- For query syntax help, see our [OpenSearch Query Guide](opensearch-query-syntax)
+- For field definitions, visit [Technical Fields](technical-fields)
+- For visualization help, check our [OpenSearch guide](opensearch-interactive)
+- For CPV code reference, see [CPV Codes Guide](procurement-cpv-codes)

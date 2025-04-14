@@ -1,130 +1,141 @@
 # Statistics Dashboard
 
 ## Overview
-- Integration with EU procurement data
-- Purpose: Contextual analysis of procurement trends through demographic and economic indicators
-- Data Sources: OECD and Eurostat integration
+The Statistics Dashboard combines procurement data with key demographic and economic indicators from authoritative sources (OECD and Eurostat) to provide comprehensive context for procurement analysis. This integration enables procurement professionals to:
+
+- Analyze healthcare procurement trends in relation to population demographics
+- Understand spending patterns in context of economic indicators
+- Compare procurement strategies across different healthcare systems
+- Identify potential procurement needs based on demographic shifts
 
 ## Visualization Components
 
 ### 1. Demographic Trends Line Plots
 #### Description
-Series of interactive line plots showing demographic trends across EU countries, providing context for procurement analysis.
+Interactive line plots that visualize demographic changes across EU member states, helping procurement professionals understand population-driven demands.
 
 #### Technical Specification
-- **Type:** Line plot
-- **Encoding:**
-  - X-axis: Year
-  - Y-axis: Metric value (population, rates, etc.)
-  - Lines: Country representation
-- **Data Range:** Varies by metric
-- **Update Frequency:** Quarterly
+- **Visualization Type:** Multi-line plots with country comparison
+- **Data Display:**
+  - Time series on horizontal axis (2010-present)
+  - Metric values on vertical axis
+  - Color-coded lines for country identification
+- **Update Frequency:** Quarterly data updates
+- **Data Sources:** Eurostat demographic databases
+
+#### Available Metrics
+- Total population trends
+- Percentage of population over 65 years
+- Birth rates per country
+- Population growth percentages
+- Mortality rates (per 1,000 individuals)
+- Infant mortality rates (per 1,000 live births)
 
 #### Interactivity
-- Country selection
-- Time range adjustment
-- Metric comparison
-- Tooltip information
-
-#### Use Case
-Analyzing how demographic changes in a country correlate with procurement patterns in healthcare services.
+- Country selection for focused analysis
+- Time range adjustment for trend identification
+- Metric comparison across countries
+- Detailed tooltips with precise values
 
 ### 2. Health Metrics Dot Plots
 #### Description
-Two-dimensional dot plots visualizing gender-specific health metrics with historical trails.
+Gender-specific health indicators displayed through interactive dot plots, enabling analysis of healthcare service needs across populations.
 
 #### Technical Specification
-- **Type:** Interactive 2D dot plot
-- **Encoding:**
-  - X-axis: Female metric value
-  - Y-axis: Male metric value
-  - Color: Country
-  - Size: Population
-- **Data Range:** 2010-present
-- **Update Frequency:** Annual
+- **Visualization Type:** Interactive 2D dot plots
+- **Data Display:**
+  - Female metrics on horizontal axis
+  - Male metrics on vertical axis
+  - Country-specific color coding
+  - Population-based dot sizing
+- **Time Coverage:** 2010-present
+- **Update Schedule:** Annual updates
 
-#### Interactivity
-- Timeline slider
-- Country selection
-- Three-year historical trail
-- Metric comparison
-
-#### Use Case
-Comparing gender-specific health indicators across countries to identify procurement needs in healthcare services.
-
-### 3. Healthcare Expenditure Area Plots
-#### Description
-Stacked area plots showing healthcare expenditure breakdown by various categories.
-
-#### Technical Specification
-- **Type:** Faceted stacked area plots
-- **Encoding:**
-  - X-axis: Year
-  - Y-axis: Percentage of expenditure
-  - Color: Category (scheme/function/provider)
-  - Facets: Country
-- **Data Range:** 2010-present
-- **Update Frequency:** Annual
-
-#### Interactivity
-- Category selection
-- Country comparison
-- Time range adjustment
-- Tooltip with exact percentages
-
-#### Use Case
-Analyzing healthcare expenditure patterns to inform procurement strategies and budget allocation.
-
-## Demographic Indicators
-### Population Metrics
-- Total population trends
-- Age distribution analysis
-- Population growth rates
-- Birth and mortality rates
-
-### Health Metrics
-- Life expectancy analysis
-- Healthy life years
-- Infant mortality rates
+#### Available Metrics
+- Life expectancy comparison
+- Healthy life years analysis
 - Gender-specific health indicators
+
+#### Interactivity
+- Interactive timeline navigation
+- Country-specific data selection
+- Three-year historical tracking
+- Comparative analysis tools
+
+### 3. Healthcare Expenditure Analysis
+#### Description
+Comprehensive visualization of healthcare spending patterns through stacked area plots, essential for procurement planning and budget allocation.
+
+#### Technical Specification
+- **Visualization Type:** Faceted stacked area plots
+- **Data Display:**
+  - Time series on horizontal axis
+  - Expenditure percentages on vertical axis
+  - Category-based color coding
+  - Country-specific facets
+- **Time Coverage:** 2010-present
+- **Update Schedule:** Annual updates
+
+#### Expenditure Categories
+
+##### Financing Schemes
+- Compulsory Insurance
+- Out-of-Pocket Payments
+- Government Schemes
+- Voluntary Schemes
+
+##### Healthcare Functions
+- Curative Care
+- Medical Goods
+- Ancillary Services
+- Preventive Care
+- Governance and Administration
+- Rehabilitative Care
+- Long-Term Care
+
+##### Provider Types
+- Retailers/Medical Goods Providers
+- Hospitals
+- Ambulatory Providers
+- Ancillary Service Providers
+- Administration Providers
+- Preventive Care Providers
+- Long-Term Care Facilities
 
 ## Economic Indicators
 ### GDP Analysis
+Track economic context through:
 - Per capita GDP trends
-- Country-specific comparisons
-- Economic growth patterns
+- Country-specific economic comparisons
+- Growth pattern analysis
+- Healthcare spending as percentage of GDP
 
-### Healthcare Expenditure
-- Total expenditure analysis
-- Per capita expenditure
+### Healthcare Expenditure Metrics
+Monitor healthcare spending through:
+- Total expenditure tracking
+- Per capita spending analysis
 - Budget allocation patterns
-- Financing scheme breakdown
-
-### Healthcare Functions
-- Curative care expenditure
-- Preventive care analysis
-- Medical goods distribution
-- Administrative costs
-
-### Provider Analysis
-- Hospital expenditure
-- Ambulatory services
-- Long-term care facilities
-- Retail and goods providers
+- Financing scheme distributions
 
 ## Interactive Features
 ### Visualization Tools
-- Line plot capabilities
-- Dot plot interactions
-- Timeline controls
-- Country selection options
+The dashboard provides:
+- Interactive line plot navigation
+- Dot plot manipulation tools
+- Timeline control sliders
+- Country selection interfaces
 
 ### Data Exploration
-- Historical data trails
-- Comparative analysis tools
-- Filtering options
-- Custom view settings
-### Known Issues
-- Slider responsiveness
-- Navigation trail limitations
-- Performance considerations 
+Enable detailed analysis through:
+- Historical data tracking
+- Cross-country comparisons
+- Custom filtering options
+- Flexible view configurations
+
+### Known Limitations
+Current version considerations:
+- Timeline slider responsiveness may vary
+- Historical trail navigation has some limitations
+- Performance may be affected by large data selections
+
+For detailed guidance on using specific features, refer to our [OpenSearch guide](opensearch-interactive) and [Data Explorer](dashboards-explore) documentation. 
