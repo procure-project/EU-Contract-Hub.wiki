@@ -1,134 +1,99 @@
 # Contract Dashboard
 
 ## Overview
-The Contract Dashboard provides comprehensive analysis of EU procurement regulations, procedures, and techniques. This dashboard helps procurement professionals:
-
-- Understand contract classifications under Directive 2014/24/EU
-- Analyze procurement routes and their effectiveness
-- Monitor compliance with procurement procedures
-- Evaluate procurement technique adoption and impact
-
-All data is sourced from TED (Tenders Electronic Daily) with daily updates.
+- Purpose: Analysis of EU procurement regulations and procedures
+- Scope: Contract classification and procurement methods
+- Data Source: TED (Tenders Electronic Daily)
 
 ## Visualization Components
 
-### 1. Contract Nature Analysis
+### 1. Contract Nature Donut Plot
 #### Description
-Interactive donut visualization showing the distribution of contracts across the three main categories defined by EU Directive 2014/24/EU:
-
-- **Works:** Construction and civil engineering projects
-- **Supplies:** Product purchases, leases, and rentals
-- **Services:** Intellectual and non-intellectual services
+Interactive donut plot showing the distribution of contracts by nature (Works, Supplies, Services).
 
 #### Technical Specification
-- **Visualization Type:** Interactive donut plot
-- **Data Display:**
-  - Segment size: Proportional to volume or value (toggleable)
-  - Color coding: Contract nature categories
-  - Center display: Total metrics and toggle controls
-- **Time Coverage:** 2017-present
-- **Update Schedule:** Daily updates from TED
+- **Type:** Donut plot
+- **Encoding:**
+  - Segment size: Contract volume/value (toggleable)
+  - Color: Contract nature
+  - Center: Total metrics
+- **Data Range:** 2017-present
+- **Update Frequency:** Daily
 
 #### Interactivity
-- Volume/value toggle via center click
-- Detailed metrics on hover
-- Segment selection for filtering
-- Cross-dashboard filter application
+- Volume/value toggle
+- Hover for detailed figures
+- Segment selection
+- Filter application
 
-### 2. Procurement Route Analysis
+#### Use Case
+Quick assessment of procurement focus areas and contract type distribution across regions.
+
+### 2. Procurement Route Bar Plots
 #### Description
-Stacked horizontal bar visualizations showing how procurement activities are organized across different administrative levels and collaboration types.
+Stacked horizontal bar plots showing procurement route distribution by volume and value.
 
 #### Technical Specification
-- **Visualization Type:** Stacked horizontal bar plots
-- **Data Display:**
-  - Horizontal axis: Contract count or value
-  - Vertical axis: Route categories
-  - Color coding: Route types
-  - Stacking: Administrative levels
-- **Time Coverage:** 2017-present
-- **Update Schedule:** Daily updates
-
-#### Route Categories
-- **Direct Procurement:** Individual authority purchases
-- **Centralized Procurement:**
-  - National level management
-  - Regional level management
-  - Unspecified level management
-- **Joint Procurement:** Within-country collaboration
-- **Cross-Country Procurement:** Multi-country collaboration
-- **Other Categories:**
-  - Not Applicable
-  - Unknown/Undefined
+- **Type:** Horizontal bar plots (stacked)
+- **Encoding:**
+  - X-axis: Contract count/value
+  - Y-axis: Procurement route categories
+  - Color: Route type
+  - Stack: Sub-categories
+- **Data Range:** 2017-present
+- **Update Frequency:** Daily
 
 #### Interactivity
-- Detailed metrics on hover
-- Route category selection
+- Hover for detailed metrics
+- Route selection
 - Value/volume toggle
-- Filter synchronization
+- Filter application
 
-### 3. Procurement Procedures
+#### Use Case
+Analysis of procurement centralization trends and route preferences across member states.
+
+### 3. Procedure Distribution Plots
 #### Description
-Comparative visualization of standardized legal procedures used in contract awarding, as defined by EU procurement regulations.
+Comparative horizontal bar plots showing procurement procedure distribution.
 
 #### Technical Specification
-- **Visualization Type:** Horizontal bar plots
-- **Data Display:**
-  - Horizontal axis: Procedure frequency or value
-  - Vertical axis: Procedure types
-  - Color coding: Procedure categories
-  - Stacking: Sub-procedures where applicable
-- **Time Coverage:** 2017-present
-- **Update Schedule:** Daily updates
-
-#### Procedure Types
-- **Open Procedure:** Universal participation
-- **Restricted Procedure:** Criteria-based participation
-- **Negotiated Procedures:**
-  - With prior publication
-  - Without prior publication (exceptional cases)
-- **Competitive Dialogue:** Complex contract negotiations
-- **Innovation Partnership:** Novel solution development
+- **Type:** Horizontal bar plots
+- **Encoding:**
+  - X-axis: Procedure frequency/value
+  - Y-axis: Procedure types
+  - Color: Procedure category
+  - Stack: Sub-procedures
+- **Data Range:** 2017-present
+- **Update Frequency:** Daily
 
 #### Interactivity
-- Procedure type selection
+- Procedure selection
 - Value/volume toggle
-- Detailed data on hover
-- Cross-component filtering
+- Hover for detailed data
+- Filter application
 
-### 4. Procurement Techniques
+#### Use Case
+Monitoring compliance with procurement regulations and identifying preferred procedures.
+
+### 4. Technique Analysis Plots
 #### Description
-Analysis of specific methodologies and tools employed in the procurement process, showing adoption rates and financial impact.
+Comparative charts showing procurement technique distribution and impact.
 
 #### Technical Specification
-- **Visualization Type:** Horizontal bar plots
-- **Data Display:**
-  - Horizontal axis: Technique frequency or value
-  - Vertical axis: Technique types
-  - Color coding: Technique categories
-  - Impact visualization: Size encoding
-- **Time Coverage:** 2017-present
-- **Update Schedule:** Daily updates
-
-#### Technique Categories
-- **Framework Agreement:** Long-term arrangements
-- **Dynamic Purchasing Systems:** Flexible supplier integration
-- **Electronic Tools:**
-  - Electronic auctions
-  - Electronic catalogues
-- **Collaborative Approaches:**
-  - Centralized purchasing activities
-  - Occasional joint procurement
-  - Cross-border procurement
+- **Type:** Horizontal bar plots
+- **Encoding:**
+  - X-axis: Technique frequency/value
+  - Y-axis: Technique types
+  - Color: Technique category
+  - Size: Impact metric
+- **Data Range:** 2017-present
+- **Update Frequency:** Daily
 
 #### Interactivity
 - Technique selection
-- Metric comparison options
-- Detailed information on hover
-- Filter synchronization
+- Metric comparison
+- Hover for details
+- Filter application
 
-## Additional Resources
-- For procurement regulation details, see our [Procurement Regulations](procurement-regulations) guide
-- For data field definitions, consult the [Technical Fields](technical-fields) documentation
-- For advanced filtering, visit the [Data Explorer](dashboards-explore)
-- For visualization help, see our [OpenSearch guide](opensearch-interactive)
+#### Use Case
+Evaluating the effectiveness of different procurement techniques and their adoption rates.
