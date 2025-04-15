@@ -3,10 +3,14 @@
 ## Overview
 OpenSearch Dashboards provides a rich set of visualization tools for analyzing procurement data. While visualizations cannot be permanently saved, they can be shared via URLs and recreated easily using this guide.
 
+Each visualization transforms raw procurement data into meaningful graphical representations. The right visualization can reveal patterns, trends, and insights that might not be apparent from looking at the data tables alone.
+
+This guide will help you select, create, and share visualizations tailored to procurement analysis.
+
 ## Visualization Types
 
 ### 1. Area Charts
-Perfect for showing trends over time with the ability to stack multiple series.
+Area charts illustrate trends over time by displaying the evolution of numeric values through filled-in areas. They work particularly well for showing cumulative values or comparing multiple data series.
 
 **Use Cases:**
 - Contract value distribution over time
@@ -19,8 +23,9 @@ Perfect for showing trends over time with the ability to stack multiple series.
 3. Y-axis: Numeric field (e.g., "Value")
 4. Optional: Split series by "Contract Nature"
 
+
 ### 2. Bar Charts
-Ideal for comparing categories and showing distributions.
+Bar charts compare categories against numeric values using rectangular bars. The length of each bar represents the value, making it easy to compare magnitudes across different categories.
 
 **Use Cases:**
 - CPV code distribution
@@ -34,7 +39,7 @@ Ideal for comparing categories and showing distributions.
 4. Optional: Stack by "Contract Nature"
 
 ### 3. Pie/Donut Charts
-Best for showing proportions and percentages.
+Pie and donut charts display proportions of a whole. Each slice represents a category's share of the total, making them ideal for showing percentage distributions.
 
 **Use Cases:**
 - Contract nature distribution
@@ -46,8 +51,15 @@ Best for showing proportions and percentages.
 2. Slice size: Count or sum of "Value"
 3. Split slices: Category field (e.g., "Contract Nature")
 
+> **Procurement Example:**  
+> To visualize the distribution of procurement procedures:  
+> 1. Create a pie chart with slice size: Count of documents  
+> 2. Split slices by "Procurement Type"  
+> 3. Use the "Donut" option for better readability  
+> This reveals which procurement procedures are most commonly used (Open, Restricted, Negotiated, etc.).
+
 ### 4. Data Table
-Detailed view of procurement data with sorting and filtering.
+Data tables present detailed information in rows and columns. They enable sorting, pagination, and customized columns, making them ideal for detailed data examination.
 
 **Use Cases:**
 - Contract details listing
@@ -60,8 +72,16 @@ Detailed view of procurement data with sorting and filtering.
 3. Enable sorting and pagination
 4. Add sum/average for numeric columns
 
+> **Procurement Example:**  
+> To create a detailed view of high-value contracts:  
+> 1. Create a data table with columns: "Title", "Value", "Contracting Authority", "Country", "CPV Description"  
+> 2. Add a filter for "Value" > 1,000,000  
+> 3. Sort by "Value" in descending order  
+> 4. Add sum of "Value" as a footer  
+> This provides a detailed list of major procurement contracts with essential information.
+
 ### 5. Metric
-Single-number displays for key performance indicators.
+Metric visualizations display single numbers or values prominently. They're perfect for key performance indicators or summary statistics that need emphasis.
 
 **Use Cases:**
 - Total contract count
@@ -74,8 +94,9 @@ Single-number displays for key performance indicators.
 3. Optional: Add trend arrow
 4. Configure thresholds if needed
 
+
 ### 6. Heat Maps
-Visualize data density and patterns.
+Heat maps use color intensity to represent data values in a two-dimensional grid. They're excellent for showing patterns and concentrations across two variables.
 
 **Use Cases:**
 - Geographic distribution of contracts
@@ -88,8 +109,9 @@ Visualize data density and patterns.
 3. X-axis: Date intervals
 4. Color intensity: Count or sum of "Value"
 
+
 ### 7. Tag Cloud
-Visualize frequency of terms.
+Tag clouds visualize text data by displaying words with sizes proportional to their frequency. They provide a quick visual impression of dominant terms.
 
 **Use Cases:**
 - Common CPV codes
@@ -101,101 +123,90 @@ Visualize frequency of terms.
 2. Size: Count of occurrences
 3. Tags: Category field (e.g., "CPV Description")
 
+> **Procurement Example:**  
+> To visualize the most common procurement descriptions:  
+> 1. Create a tag cloud with tags: "Title" (using significant terms aggregation)  
+> 2. Size: Count of documents  
+> 3. Set maximum number of tags to 50  
+> This highlights the most frequently occurring terms in procurement titles, giving insight into common procurement subjects.
+
 ## Creating Custom Visualizations
 
 ### Basic Steps
+Creating a visualization in the EU Contract Hub follows this workflow:
+
 1. Click "Visualize" in the left menu
 2. Choose "Create visualization"
 3. Select visualization type
 4. Configure data source
 5. Set up visualization parameters
 
+The process is designed to be intuitive, allowing you to see changes in real-time as you configure your visualization.
+
 ### Data Selection
-1. Choose index pattern
-2. Select time range if applicable
-3. Apply filters as needed
-4. Configure metrics and buckets
+Before visualizing data, you need to specify what data to include:
+
+1. Choose index pattern (default is the `procure index)
+2. Select time range if applicable (e.g., last 5 years)
+3. Apply filters as needed (e.g., specific countries or CPV codes)
+4. Configure metrics and buckets to define what data to display
+
 
 ### Metrics Configuration
-- Count of records
-- Sum of values
-- Average calculations
-- Custom formulas
-- Percentiles
+Metrics determine the numeric values in your visualization:
+
+- **Count**: Number of procurement documents (contracts)
+- **Sum**: Total of a numeric field (e.g., contract values)
+- **Average**: Mean value of a numeric field (e.g., average contract value)
+- **Percentiles**: Statistical distribution (e.g., median contract value)
+- **Unique Count**: Number of distinct values (e.g., unique contracting authorities)
+
 
 ### Bucket Configuration
-- Date histograms
-- Range intervals
-- Terms aggregations
-- Filters
-- Custom labels
+Buckets split your data into meaningful groups:
+
+- **Date Histogram**: Groups by time intervals (e.g., contracts by month)
+- **Terms**: Groups by values of a field (e.g., contracts by country)
+- **Range**: Groups by numeric ranges (e.g., value brackets)
+- **Filters**: Groups by specific criteria (e.g., healthcare vs. non-healthcare)
+- **Significant Terms**: Finds statistically notable terms
 
 ## Sharing and URL Parameters
 
 ### Sharing Options
-1. Generate share URL
-2. Copy shortened URL
-3. Embed in iframes
-4. Export as PNG
+Since visualizations cannot be permanently saved in the EU Contract Hub, sharing is done through URLs:
+
+1. After creating a visualization, click the "Share" button
+2. Copy the generated URL (this captures all visualization settings)
+3. Share the URL with colleagues (they will see the exact same visualization)
+4. Bookmark important visualizations for your own reference
+
+> **Sharing Tip:**  
+> URLs can be quite long, so consider using a URL shortener service for easier sharing. All visualization parameters are encoded in the URL, so shortening doesn't lose any information.
 
 ### URL Parameters
-- Time range selection
-- Filter states
-- Visual settings
-- Index pattern
-- Query parameters
+The shared URL contains parameters that define your visualization:
+
+- Time range selection (from and to dates)
+- Applied filters and queries
+- Visualization type and configuration
+- Metric and bucket settings
+- Display options (colors, labels, etc.)
+
+These parameters can be modified directly in the URL if needed, allowing for advanced customization.
 
 ## Best Practices
 
 ### Data Presentation
-1. Choose appropriate visualization type
-2. Use clear labels and titles
-3. Apply consistent color schemes
-4. Include relevant context
-5. Consider data volume
+Follow these guidelines for effective data visualization:
 
-### Performance Tips
-1. Limit bucket size
-2. Use appropriate time intervals
-3. Apply necessary filters
-4. Optimize aggregations
-5. Consider browser limitations
-
-### Common Patterns
-1. Overview + Detail
-2. Comparative Analysis
-3. Trend Analysis
-4. Geographic Distribution
-5. Temporal Patterns
+1. **Choose appropriate visualization type**: Use bar charts for comparisons, line/area charts for trends, pie charts for proportions
+2. **Use clear labels and titles**: Make sure viewers understand what they're seeing
+3. **Apply consistent color schemes**: Use colors meaningfully (e.g., same color for same contract type across visualizations)
+4. **Include relevant context**: Add filters to focus on specific segments of data
+5. **Consider data volume**: For large datasets, use aggregations rather than showing all data points
 
 ## Troubleshooting
 
-### Common Issues
-- No results showing
-- Performance problems
-- Incorrect aggregations
-- Display glitches
-- Browser compatibility
 
-### Solutions
-1. Verify data availability
-2. Check bucket settings
-3. Validate metric calculations
-4. Clear browser cache
-5. Update browser
-
-## Integration with Dashboards
-
-### Panel Settings
-- Size and position
-- Title and description
-- Background colors
-- Border settings
-- Refresh intervals
-
-### Interactions
-- Click-through actions
-- Drill-down capabilities
-- Filter propagation
-- Time range sync
-- Cross-filtering 
+To learn about filtering options in visualizations, refer to the [Filter System Documentation](opensearch-filters). 
