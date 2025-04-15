@@ -29,28 +29,28 @@ The dashboard header presents three essential metrics:
 
 ### Interactive Map
 
-| Plot ID / Name | Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+| Name | Description | Encoding | Interactivity | Notes |
 |----------------|-------------|------------------------------------------|----------------|-------|
-| eu_contract_map | Choropleth map showing contract distribution across EU member states | Color: Contract volume per country<br>Shape: Country boundaries | Hover: Shows country name and exact contract count<br>Click: Filters all dashboard components to selected country<br>Double-click: Resets filter | Data ranges:<br>1,105 - 64,496<br>64,496 - 127,887<br>127,887 - 191,279<br>191,279 - 254,670 |
+| eu_contract_map | Choropleth map showing contract distribution across EU member states | `Color`: Contract volume per country<br>`Shape`: Country boundaries | `Hover`: Shows country name and exact contract count<br>`Click`: Filters all dashboard components to selected country<br>`Double-click`: Resets filter ||
 
 ### Data Sources Visualization
 
-| Plot ID / Name | Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+| Name | Description | Encoding | Interactivity | Notes |
 |----------------|-------------|------------------------------------------|----------------|-------|
-| source_timeline | Stacked area chart showing evolution of data sources over time | X: Timeline (2017-present)<br>Y: Contract volume<br>Color: Data format type | Hover: Shows date and volume by format<br>Click: Filters by format type<br>Drag: Select time range<br>Legend: Toggle visibility | Format types:<br>- Legacy XML + CSV<br>- Legacy XML only<br>- EForms + CSV<br>- EForms only |
+| source_timeline | Stacked area chart showing evolution of data sources over time | `X`: Timeline (2017-present)<br>Y: Contract volume<br>`Color`: Data format type | `Hover`: Shows date and volume by format<br>`Click`: Filters by format type<br>`Drag`: Select time range<br>`Legend`: Toggle visibility | Format types:<br>- Legacy XML + CSV<br>- Legacy XML only<br>- EForms + CSV<br>- EForms only |
 
 ### Contract Value Analysis
 #### Linear Distribution
 
-| Plot ID / Name | Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+| Name | Description | Encoding | Interactivity | Notes |
 |----------------|-------------|------------------------------------------|----------------|-------|
-| value_hist_linear | Histogram showing distribution of contract values | X: Contract value ranges (EUR)<br>Y: Contract count (log scale) | Hover: Shows range and count<br>Click: Filters to value range<br>Brush: Select multiple ranges | Emphasizes high-value contracts<br>Y-axis uses log scale for better visibility |
+| value_hist_linear | Histogram showing distribution of contract values | `X`: Contract value ranges (EUR)<br>`Y`: Contract count (log scale) | `Hover`: Shows range and count<br>`Click`: Filters to value range<br>`Brush`: Select multiple ranges | Emphasizes high-value contracts<br>Y-axis uses log scale for better visibility |
 
 #### Logarithmic Distribution
 
-| Plot ID / Name | Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+| Name | Description | Encoding | Interactivity | Notes |
 |----------------|-------------|------------------------------------------|----------------|-------|
-| value_hist_log | Histogram showing contract value distribution with logarithmic scale | X: Log₁₀(contract value)<br>Y: Contract count | Hover: Shows value range and count<br>Click: Filters to value range<br>Brush: Select multiple ranges | Value range: 100 EUR to 10¹¹ EUR<br>Excludes outliers below 100 EUR |
+| value_hist_log | Histogram showing contract value distribution with logarithmic scale | `X`: Log₁₀(contract value)<br>`Y`: Contract count | `Hover`: Shows value range and count<br>Click: Filters to value range<br>Brush: Select multiple ranges | Value range: 100 EUR to 10¹¹ EUR<br>Excludes outliers below 100 EUR |
 
 ## Interactive Features
 ### Filtering System
