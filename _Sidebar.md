@@ -3,7 +3,7 @@
 ## Main Pages
 - [Home](Home)
 - [Getting Started](getting-started)
-- [Glossary](glossary)  // Added link to glossary page
+- [Glossary](glossary)
 
 ## Dashboard Guides
 - [Main Dashboard](dashboards-main)
