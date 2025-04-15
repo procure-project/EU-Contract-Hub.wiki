@@ -36,4 +36,4 @@
 - [Data Index Field](technical-fields)
 - [Data Ingestion and Processing](technical-pipeline)
 - [System Architecture](technical-architecture)
-- [Navigating the Repository](technical-repository)
+- [Deployment Guide](technical-repository)
