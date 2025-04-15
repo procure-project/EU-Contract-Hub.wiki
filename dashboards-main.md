@@ -29,28 +29,28 @@ The dashboard header presents three essential metrics:
 
 ### Interactive Map
 
-| Name | Description | Encoding | Interactivity | Notes |
-|----------------|-------------|------------------------------------------|----------------|-------|
-| eu_contract_map | Choropleth map showing contract distribution across EU member states | `Color`: Contract volume per country<br>`Shape`: Country boundaries | `Hover`: Shows country name and exact contract count<br>`Click`: Filters all dashboard components to selected country<br>`Double-click`: Resets filter ||
+| Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+|-------------|------------------------------------------|----------------|-------|
+| <small>Choropleth map showing contract distribution across EU member states</small> | <small>`Color`: Contract volume per country<br>`Shape`: Country boundaries</small> | <small>`Hover`: Shows country name and exact contract count<br>`Click`: Filters all dashboard components to selected country<br>`Double-click`: Resets filter</small> | <small>Data ranges:<br>1,105 - 64,496<br>64,496 - 127,887<br>127,887 - 191,279<br>191,279 - 254,670</small> |
 
 ### Data Sources Visualization
 
-| Name | Description | Encoding | Interactivity | Notes |
-|----------------|-------------|------------------------------------------|----------------|-------|
-| source_timeline | Stacked area chart showing evolution of data sources over time | `X`: Timeline (2017-present)<br>Y: Contract volume<br>`Color`: Data format type | `Hover`: Shows date and volume by format<br>`Click`: Filters by format type<br>`Drag`: Select time range<br>`Legend`: Toggle visibility | Format types:<br>- Legacy XML + CSV<br>- Legacy XML only<br>- EForms + CSV<br>- EForms only |
+| Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+|-------------|------------------------------------------|----------------|-------|
+| <small>Stacked area chart showing evolution of data sources over time</small> | <small>`X`: Timeline (2017-present)<br>`Y`: Contract volume<br>`Color`: Data format type</small> | <small>`Hover`: Shows date and volume by format<br>`Click`: Filters by format type<br>`Drag`: Select time range<br>`Legend`: Toggle visibility</small> | <small>Format types:<br>- Legacy XML + CSV<br>- Legacy XML only<br>- EForms + CSV<br>- EForms only</small> |
 
 ### Contract Value Analysis
 #### Linear Distribution
 
-| Name | Description | Encoding | Interactivity | Notes |
-|----------------|-------------|------------------------------------------|----------------|-------|
-| value_hist_linear | Histogram showing distribution of contract values | `X`: Contract value ranges (EUR)<br>`Y`: Contract count (log scale) | `Hover`: Shows range and count<br>`Click`: Filters to value range<br>`Brush`: Select multiple ranges | Emphasizes high-value contracts<br>Y-axis uses log scale for better visibility |
+| Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+|-------------|------------------------------------------|----------------|-------|
+| <small>Histogram showing distribution of contract values</small> | <small>`X`: Contract value ranges (EUR)<br>`Y`: Contract count (log scale)</small> | <small>`Hover`: Shows range and count<br>`Click`: Filters to value range<br>`Brush`: Select multiple ranges</small> | <small>Emphasizes high-value contracts<br>Y-axis uses log scale for better visibility</small> |
 
 #### Logarithmic Distribution
 
-| Name | Description | Encoding | Interactivity | Notes |
-|----------------|-------------|------------------------------------------|----------------|-------|
-| value_hist_log | Histogram showing contract value distribution with logarithmic scale | `X`: Log₁₀(contract value)<br>`Y`: Contract count | `Hover`: Shows value range and count<br>Click: Filters to value range<br>Brush: Select multiple ranges | Value range: 100 EUR to 10¹¹ EUR<br>Excludes outliers below 100 EUR |
+| Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+|-------------|------------------------------------------|----------------|-------|
+| <small>Histogram showing contract value distribution with logarithmic scale</small> | <small>`X`: Log₁₀(contract value)<br>`Y`: Contract count</small> | <small>`Hover`: Shows value range and count<br>`Click`: Filters to value range<br>`Brush`: Select multiple ranges</small> | <small>Value range: 100 EUR to 10¹¹ EUR<br>Excludes outliers below 100 EUR</small> |
 
 ## Interactive Features
 ### Filtering System
