@@ -7,6 +7,42 @@ The Main Dashboard serves as your central command center, presenting key metrics
 
 For detailed guidance on specific features, visit our [Statistics Dashboard](dashboards-statistics) or [Contract Dashboard](dashboards-contracts) pages.
 
+### Use Case: Understanding Data Coverage and Contract Value Patterns
+
+> **Scenario**: As a data analyst, you want to understand the coverage and quality of procurement data across different countries and explore how contract values are distributed in the platform.
+>
+> **Step-by-step guide**:
+>
+> 1. Explore the Interactive Map
+>    * View the distribution of contracts across all EU countries
+>    * Hover over different countries to compare contract volumes
+>    * Identify countries with highest data coverage
+>
+> 2. Focus on a specific country
+>    * Click on a country of interest in the map
+>    * Notice how the Key Metrics panel updates to show:
+>      - Filtered total contract count
+>      - Total monetary value for the country
+>      - Date of the most recent contract
+>
+> 3. Analyze contract values
+>    * First, view the Linear Distribution histogram
+>      - Observe the overall shape of value distribution
+>      - Note any prominent peaks or patterns
+>    * Switch to the Logarithmic Distribution
+>      - See how values cluster across orders of magnitude
+>      - Identify common contract value ranges
+>
+> 4. Reset and explore data sources
+>    * Click the filter icon in the top-left corner
+>    * Clear all filters to return to full dataset
+>    * In the Data Sources visualization:
+>      - Observe the evolution of data formats over time
+>      - Note transitions between XML and newer formats
+>      - Use timeline drag to focus on specific periods
+>
+> **Outcome**: You gain insights into data coverage across countries, understand typical contract value ranges, and can assess the completeness and evolution of procurement data sources.
+
 ## Navigation Structure
 ### Main Navigation Menu
 The EU Contract Hub offers several specialized dashboards, each focusing on different aspects of procurement data:
@@ -29,26 +65,26 @@ The dashboard header presents three essential metrics:
 
 ### Interactive Map
 
-| Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+| Description | Encoding | Interactivity | Notes |
 |-------------|------------------------------------------|----------------|-------|
-| <small>Choropleth map showing contract distribution across EU member states</small> | <small>`Color`: Contract volume per country<br>`Shape`: Country boundaries</small> | <small>`Hover`: Shows country name and exact contract count<br>`Click`: Filters all dashboard components to selected country<br>`Double-click`: Resets filter</small> | <small>Data ranges:<br>1,105 - 64,496<br>64,496 - 127,887<br>127,887 - 191,279<br>191,279 - 254,670</small> |
+| <small>Choropleth map showing contract distribution across EU member states</small> | <small>`Color`: Contract volume per country<br>`Shape`: Country boundaries</small> | <small>`Hover`: Shows country name and exact contract count<br>`Click`: Filters all dashboard components to selected country<br>`Double-click`: Resets filter</small> | |
 
 ### Data Sources Visualization
 
-| Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+| Description | Encoding | Interactivity | Notes |
 |-------------|------------------------------------------|----------------|-------|
-| <small>Stacked area chart showing evolution of data sources over time</small> | <small>`X`: Timeline (2017-present)<br>`Y`: Contract volume<br>`Color`: Data format type</small> | <small>`Hover`: Shows date and volume by format<br>`Click`: Filters by format type<br>`Drag`: Select time range<br>`Legend`: Toggle visibility</small> | <small>Format types:<br>- Legacy XML + CSV<br>- Legacy XML only<br>- EForms + CSV<br>- EForms only</small> |
+| <small>Stacked area chart showing evolution of data sources over time</small> | <small>`X`: Timeline (2017-present)<br>`Y`: Contract volume<br>`Color`: Data format type</small> | <small>`Hover`: Shows date and volume by format<br>`Click`: Filters by format type<br>`Drag`: Select time range<br>`Legend`: Toggle visibility</small> | |
 
 ### Contract Value Analysis
 #### Linear Distribution
 
-| Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+| Description | Encoding | Interactivity | Notes |
 |-------------|------------------------------------------|----------------|-------|
-| <small>Histogram showing distribution of contract values</small> | <small>`X`: Contract value ranges (EUR)<br>`Y`: Contract count (log scale)</small> | <small>`Hover`: Shows range and count<br>`Click`: Filters to value range<br>`Brush`: Select multiple ranges</small> | <small>Emphasizes high-value contracts<br>Y-axis uses log scale for better visibility</small> |
+| <small>Histogram showing distribution of contract values</small> | <small>`X`: Contract value ranges (EUR)<br>`Y`: Contract count (log scale)</small> | <small>`Hover`: Shows range and count<br>`Click`: Filters to value range<br>`Brush`: Select multiple ranges</small> |  |
 
 #### Logarithmic Distribution
 
-| Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+| Description | Encoding | Interactivity | Notes |
 |-------------|------------------------------------------|----------------|-------|
 | <small>Histogram showing contract value distribution with logarithmic scale</small> | <small>`X`: Log₁₀(contract value)<br>`Y`: Contract count</small> | <small>`Hover`: Shows value range and count<br>`Click`: Filters to value range<br>`Brush`: Select multiple ranges</small> | <small>Value range: 100 EUR to 10¹¹ EUR<br>Excludes outliers below 100 EUR</small> |
 

@@ -62,131 +62,117 @@ For more information about the PROCURE project, visit [projectprocure.eu](https:
 
 ## Practical Examples
 
-### Example 1: Dashboard Navigation
+**Scenario 1**: As a procurement analyst, you want to get a comprehensive overview of procurement trends by sector, using the platform to identify potential market opportunities in healthcare.
 
-#### Accessing the Main Dashboard
+> **Step-by-step guide**:
+>
+> 1. **Access the Main Dashboard**
+>    * Visit the [Main Dashboard](dashboards-main)
+>    * Note the top navigation bar for switching between dashboards
+>    * Observe the sidebar containing filter options
+>
+> 2. **Apply Filters to Focus on Healthcare**
+>    * Locate the date filter in the top right to select a relevant time period
+>    * Find the "Contract Value" filter in the sidebar to focus on your budget range
+>    * Apply the healthcare filter to focus on medical procurement
+>    * Click "Apply" to update all visualizations
+>
+> 3. **Analyze Sector Distribution**
+>    * Examine the CPV code distribution chart to identify prevalent categories
+>    * Note the top contracting authorities in the healthcare sector
+>    * Identify potential market gaps or oversaturated areas
+>
+> **Outcome**: You can identify key healthcare procurement trends, spot market opportunities in specific CPV categories, and determine which contracting authorities are most active in healthcare procurement.
 
-1. Visit the [[dashboards-main|Main Dashboard]]
-2. Note the top navigation bar for switching between dashboards
-3. Observe the sidebar containing filter options
+**Scenario 2**: As a procurement analyst, you want to conduct detailed research on specific contract types and procedures, using the platform to uncover patterns in how authorities structure their healthcare procurement.
 
-#### Applying Basic Filters
+> **Step-by-step guide**:
+>
+> 1. **Navigate to the Discover Interface**
+>    * Click "Discover" in the main navigation menu
+>    * Observe the search interface with field selection options
+>    * Note the filter panel on the left side
+>
+> 2. **Build a Targeted Query**
+>    * Enter relevant keywords in the search bar (e.g., "medical equipment")
+>    * Use quotation marks for exact phrases
+>    * Add field-specific filters using the syntax: "Contracting_Authority_Name:\"Ministry of Health\""
+>    * Apply date ranges to focus on recent procurement activities
+>
+> 3. **Analyze Procurement Patterns**
+>    * Sort results by contract value to identify major purchases
+>    * Examine the distribution of procurement procedures (open, restricted, etc.)
+>    * Note the average contract durations and common contract structures
+>
+> **Outcome**: You can identify patterns in how healthcare authorities structure their procurement, which procedures they prefer for different contract types, and what contract values are typical for specific medical categories.
 
-##### Date Range Selection
-1. Locate the date filter in the top right
-2. Click to open the calendar view
-3. Select start and end dates or use preset ranges
+**Scenario 3**: As a procurement analyst, you want to create custom visualizations of healthcare spending trends, using the platform to generate presentation-ready charts for stakeholder reporting.
 
-##### Contract Value Filtering
-1. Find the "Contract Value" filter in the sidebar
-2. Use the slider or input exact values
-3. Click "Apply" to update visualizations
-
-##### CPV Code Selection
-1. Open the CPV code selector
-2. Browse the hierarchical structure or search by keyword
-3. Select relevant codes
-4. See the [[procurement-cpv-codes|CPV guide]] for detailed information
-
-#### Saving and Sharing Views
-- Use the "Share" button to generate a URL
-- Export visualizations as PNG or PDF
-- Download data in CSV format
-
-### Example 2: Using the Discover Menu
-
-#### Opening the Discover Tab
-1. Click "Discover" in the main navigation
-2. See the [[opensearch-interactive|interactive search guide]] for details
-
-#### Building Basic Queries
-
-##### Text Search Examples
-1. Use the search bar for free text search
-2. Enter keywords (e.g., "medical equipment")
-3. Use quotation marks for exact phrases
-
-##### Field Filtering
-1. Select specific fields from the sidebar
-2. Apply operators (equals, contains, greater than, etc.)
-3. See the [[opensearch-filters|filter guide]] for advanced options
-
-##### Combining Multiple Conditions
-1. Use AND/OR operators to combine filters
-2. Group conditions using parentheses
-3. See the [[opensearch-query-syntax|query syntax guide]] for examples
-
-### Example 3: Visualizing Results
-
-#### Visualizing Results using OpenSearch Dashboards
-
-##### Basic Charts
-1. Select the visualization type
-2. Choose metrics and dimensions
-3. Apply aggregations as needed
-4. See the [[opensearch-visualizations|visualization guide]] for details
-
-##### Selecting Attributes
-- Choose relevant fields for analysis
-- Configure chart properties
-- Apply color schemes and labels
-
-##### Data Tables
-- View raw data in tabular format
-- Sort by any column
-- Apply column filters
-- Export selected rows
-
-##### Exporting Results
-1. Click the export button
-2. Choose format (CSV, Excel, PDF)
-3. Select full data or current view
-4. Download the file
+> **Step-by-step guide**:
+>
+> 1. **Access the Visualization Tools**
+>    * Navigate to the [Statistics Dashboard](dashboards-statistics)
+>    * Observe the available visualization templates
+>    * Click the "Create Visualization" button
+>
+> 2. **Configure Your Chart**
+>    * Select the chart type that best represents your data (bar, line, pie, etc.)
+>    * Choose relevant dimensions (time periods, countries, CPV codes)
+>    * Select metrics (contract counts, values, averages)
+>    * Apply healthcare-specific filters to focus the data
+>
+> 3. **Refine and Export**
+>    * Adjust titles, labels, and color schemes
+>    * Set appropriate data ranges and scales
+>    * Preview the visualization and make final adjustments
+>    * Export the chart in your preferred format (PNG, PDF, SVG)
+>
+> **Outcome**: You can create customized, presentation-ready visualizations that effectively communicate healthcare procurement trends to stakeholders, supporting evidence-based decision-making and strategy development.
 
 ## Wiki Structure
 
 Our documentation is organized into several key sections:
 
 ### Dashboard Guides
-- [[dashboards-main|Main Dashboard]]: Overview and quick insights
-- [[dashboards-contracts|Contract Dashboard]]: Procurement procedures analysis
-- [[dashboards-statistics|Statistics Dashboard]]: Trend analysis
-- [[dashboards-cpv|CPV Dashboard]]: Category analysis
-- [[dashboards-lots|Lot Dashboard]]: Lot-level details
+- [Main Dashboard](dashboards-main): Overview and quick insights
+- [Contract Dashboard](dashboards-contracts): Procurement procedures analysis
+- [Statistics Dashboard](dashboards-statistics): Trend analysis
+- [CPV Dashboard](dashboards-cpv): Category analysis
+- [Lot Dashboard](dashboards-lots): Lot-level details
 
 ### What is OpenSearch?
-Visit the [[opensearch-overview|OpenSearch overview]] to understand our search and analytics engine.
+Visit the [OpenSearch overview](opensearch-overview) to understand our search and analytics engine.
 
 ### Search Capabilities
-- [[opensearch-interactive|Interactive Search]]
-- [[opensearch-filters|Filter System]]
-- [[opensearch-query-syntax|Query Syntax]]
-- [[opensearch-dql|Data Query Language]]
+- [Interactive Search](opensearch-interactive)
+- [Filter System](opensearch-filters)
+- [Query Syntax](opensearch-query-syntax)
+- [Data Query Language](opensearch-dql)
 
 ### Data Visualization Tools
-See our [[opensearch-visualizations|visualization guide]] for creating impactful charts and graphs.
+See our [visualization guide](opensearch-visualizations) for creating impactful charts and graphs.
 
 ### Query Building Basics
 Learn about:
-- [[opensearch-filters|Basic Filtering]]
-- [[opensearch-query-syntax|Advanced Queries]]
-- [[opensearch-aggregations|Data Aggregation]]
+- [Basic Filtering](opensearch-filters)
+- [Advanced Queries](opensearch-query-syntax)
+- [Data Aggregation](opensearch-aggregations)
 
 ### Procurement Knowledge Base
 Access guides on:
-- [[procurement-regulations|EU Regulations]]
-- [[procurement-procedures|Procurement Procedures]]
-- [[procurement-cpv-codes|CPV Codes]]
-- [[procurement-nuts-codes|NUTS Codes]]
+- [EU Regulations](procurement-regulations)
+- [Procurement Procedures](procurement-procedures)
+- [CPV Codes](procurement-cpv-codes)
+- [NUTS Codes](procurement-nuts-codes)
 
 ### EU Procurement Framework
 Understand:
-- [[procurement-regulations|Legal Framework]]
-- [[procurement-thresholds|Value Thresholds]]
-- [[procurement-types|Contract Types]]
+- [Legal Framework](procurement-regulations)
+- [Value Thresholds](procurement-thresholds)
+- [Contract Types](procurement-types)
 
 ### Platform Architecture
 For technical details, see:
-- [[technical-data|Data Sources]]
-- [[technical-pipeline|Data Processing]]
-- [[technical-architecture|System Architecture]]
+- [Data Sources](technical-data)
+- [Data Processing](technical-pipeline)
+- [System Architecture](technical-architecture)

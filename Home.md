@@ -26,57 +26,41 @@ The EU Contract Hub serves:
 ## Your First Analysis
 
 ### Step 1: How to access the platform
-1. Visit [procure.linkeddata.es](https://procure.linkeddata.es)
-2. No registration required - the platform is open access
-3. Select your preferred language from the interface
+>1. Visit [procure.linkeddata.es](https://procure.linkeddata.es)
+>2. No registration required - the platform is open access
+>
+>### Step 2: Understanding the Interface
+>- The main navigation menu provides access to all dashboards
+>- Each dashboard focuses on specific aspects of procurement data
+>- Help icons (?) provide contextual guidance
+>- The search bar enables quick access to specific contracts
+>
+>### Step 3: Navigating the dashboard structure
+>The platform offers specialized dashboards for different analyses:
+>- [Main Dashboard](dashboards-main) for overview and quick insights
+>- [Contract Dashboard](dashboards-contracts) for procurement procedures
+>- [Statistics Dashboard](dashboards-statistics) for trend analysis
+>- [CPV Dashboard](dashboards-cpv) for category analysis
+>- [Lot Dashboard](dashboards-lots) for lot-level details
+>
+>### Step 4: Running Your First Search
+>1. Use the search bar at the top of any dashboard
+>2. Apply filters to narrow down results
+>3. Select visualization type from available options
+>4. Interact with charts to drill down into details
+>
+>### Step 5: Interpreting Results
+>- Hover over visualizations for detailed information
+>- Use the export options to download data
+>- Check the [glossary](glossary) for unfamiliar terms
+>- Consult dashboard-specific guides for detailed interpretation
 
-### Step 2: Understanding the Interface
-- The main navigation menu provides access to all dashboards
-- Each dashboard focuses on specific aspects of procurement data
-- Help icons (?) provide contextual guidance
-- The search bar enables quick access to specific contracts
-
-### Step 3: Navigating the dashboard structure
-The platform offers specialized dashboards for different analyses:
-- [[dashboards-main|Main Dashboard]] for overview and quick insights
-- [[dashboards-contracts|Contract Dashboard]] for procurement procedures
-- [[dashboards-statistics|Statistics Dashboard]] for trend analysis
-- [[dashboards-cpv|CPV Dashboard]] for category analysis
-- [[dashboards-lots|Lot Dashboard]] for lot-level details
-
-### Step 4: Running Your First Search
-1. Use the search bar at the top of any dashboard
-2. Apply filters to narrow down results
-3. Select visualization type from available options
-4. Interact with charts to drill down into details
-
-### Step 5: Interpreting Results
-- Hover over visualizations for detailed information
-- Use the export options to download data
-- Check the [[glossary]] for unfamiliar terms
-- Consult dashboard-specific guides for detailed interpretation
-
-## Example: Quick Procurement Analysis
-
-### Scenario: Analyzing Healthcare Public Contracts by Procurement Procedures
-
-1. Navigate to the [[dashboards-contracts|Contract Dashboard]]
-2. Apply the "Healthcare = True" filter in the sidebar
-3. Locate the "Procurement Procedures" section
-4. Analyze the distribution of procedures in both:
-   - Number of contracts
-   - Total contract value
-
-The visualization will show you:
-- Most common procedures in healthcare procurement
-- Value distribution across different procedures
-- Trends in procedure selection
 
 ## Next Steps
 
-- Read the [[getting-started]] guide for a comprehensive introduction
-- Explore our specialized [[dashboards-main|dashboards]]
-- Learn about [[procurement-regulations|EU procurement regulations]]
-- Master [[opensearch-interactive|search and discovery]] features
+- Read the [getting-started](getting-started) guide for a comprehensive introduction
+- Explore our specialized [dashboards](dashboards-main)
+- Learn about [EU procurement regulations](procurement-regulations)
+- Master [search and discovery](opensearch-interactive) features
 
-For technical details about data sources and processing, visit our [[technical-data|technical documentation]].
+For technical details about data sources and processing, visit our [technical documentation](technical-data).

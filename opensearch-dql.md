@@ -1,252 +1,199 @@
 # Dashboard Query Language (DQL) Guide
 
 ## Overview
-The Dashboard Query Language (DQL) is OpenSearch's powerful query interface that enables precise searching and filtering of procurement data. This guide covers both the query language itself and its practical application in searching contract data.
+Dashboard Query Language (DQL) is the powerful search syntax used in the EU Contract Hub to find and filter procurement data. DQL enables you to create precise search queries directly in the search bar, helping you locate specific contracts or analyze procurement patterns across the database.
+
+For procurement analysts, DQL offers a significant advantage over basic search by allowing field-specific searches and complex conditions that target exactly the procurement data you need.
 
 ## Query Language Fundamentals
 
 ### Basic Query Structure
-```json
-{
-  "query": {
-    "query_type": {
-      "field": "value"
-    }
-  }
-}
-```
+In its simplest form, DQL lets you search specific fields using a field:value syntax. This allows you to target your searches to particular aspects of procurement contracts.
+
+> **Field searches**: `Country:France` or `Value:>1000000`  
+> **Text searches**: `"medical equipment"` (quotes for exact phrases)
+
+When you combine multiple terms, the system applies AND logic by default, meaning all conditions must match.
+
+For a complete list of searchable fields, see the [Data Fields Reference](technical-fields).
 
 ### Common Query Types
-1. **Match Query**
-   ```json
-   {
-     "query": {
-       "match": {
-         "Title": "medical supplies"
-       }
-     }
-   }
-   ```
+DQL supports several types of searches to accommodate different procurement analysis needs:
 
-2. **Term Query**
-   ```json
-   {
-     "query": {
-       "term": {
-         "CPV": "33000000"
-       }
-     }
-   }
-   ```
+1. **Text Matching**
+   
+   Use text matching to find contracts containing specific words in fields like Title or Description:
+   
+   > `Title:"medical supplies"` finds contracts with this exact phrase in the title
 
-3. **Range Query**
-   ```json
-   {
-     "query": {
-       "range": {
-         "Value": {
-           "gte": 100000,
-           "lte": 500000
-         }
-       }
-     }
-   }
-   ```
+2. **Exact Value Matching**
+   
+   Perfect for finding contracts with specific codes or classifications:
+   
+   > `CPV:33000000` locates contracts with this exact CPV code
+
+3. **Range Queries**
+   
+   Useful for filtering contracts by value ranges or date periods:
+   
+   > `Value:[100000 TO 500000]` finds contracts valued between €100,000 and €500,000  
+   > `DispatchDate:[2023-01-01 TO 2023-12-31]` finds contracts from 2023
 
 ## Search Features
 
 ### Text Search
-- Full-text search across all fields
-- Field-specific text search
-- Phrase matching
-- Fuzzy matching for typos
-- Wildcard searches
+DQL offers several text search capabilities to help you locate relevant procurement documents:
+
+* **Full-text search**: Enter terms without a field prefix to search across all fields
+* **Field-specific search**: Use `FieldName:term` to search in specific fields (see [available text fields](technical-fields))
+* **Phrase matching**: Use quotes for exact phrases: `"hospital equipment"`
+* **Wildcards**: Use `*` for multiple characters or `?` for single characters: `medic*` matches medical, medicine, etc.
+* **Fuzzy matching**: Add `~` after a word to find similar terms, helpful for typos: `hospital~`
 
 ### Numeric and Date Operations
-- Range queries
-- Greater than/less than
-- Date formatting
-- Date ranges
-- Mathematical comparisons
+For procurement analysis involving financial values and timeframes:
+
+* **Greater/less than**: `Value:>1000000` for contracts over €1 million
+* **Between values**: `Value:[1000000 TO 5000000]` for contracts between €1-5 million
+* **Date formats**: Use ISO format (YYYY-MM-DD) for dates: `DispatchDate:2023-06-30`
+* **Date ranges**: `DispatchDate:[2023-01-01 TO 2023-06-30]` for contracts from first half of 2023
+* **Relative dates**: `DispatchDate:>now-6M` for contracts from the last 6 months
+
+For all available numeric and date fields, check the [Data Fields Reference](technical-fields).
 
 ### Boolean Logic
-- AND/OR operations
-- NOT operations
-- Complex combinations
-- Nested boolean queries
+Combine search criteria to create targeted procurement queries:
+
+* **AND operator**: `medical AND equipment` or simply `medical equipment`
+* **OR operator**: `medical OR healthcare`
+* **NOT operator**: `medical NOT equipment` or `medical -equipment`
+* **Grouping**: Use parentheses for complex logic: `(medical OR healthcare) AND equipment`
 
 ## Advanced Query Techniques
 
 ### Compound Queries
-```json
-{
-  "query": {
-    "bool": {
-      "must": [
-        { "match": { "Title": "hospital equipment" } }
-      ],
-      "filter": [
-        { "term": { "Country": "FR" } },
-        { "range": { "Dispatch Date": { "gte": "2023-01-01" } } }
-      ]
-    }
-  }
-}
-```
+Create sophisticated searches by combining multiple conditions:
+
+> `Title:"hospital equipment" AND Country:FR AND DispatchDate:>2023-01-01`
+
+This finds French contracts related to hospital equipment published since January 2023.
 
 ### Nested Queries
-For searching within nested objects (e.g., lots, contractors):
-```json
-{
-  "query": {
-    "nested": {
-      "path": "Lots",
-      "query": {
-        "bool": {
-          "must": [
-            { "match": { "Lots.Title": "medical devices" } }
-          ]
-        }
-      }
-    }
-  }
-}
-```
+For searching within structured data like lots or contractors:
+
+> `Lots.Title:"medical devices"`
+
+This searches specifically within the titles of individual lots, rather than the main contract title.
+
+For all nested field options, refer to the [Lots and Nested Fields section](technical-fields) of the data reference.
 
 ### Aggregations
-```json
-{
-  "aggs": {
-    "contract_values": {
-      "stats": {
-        "field": "Value"
-      }
-    }
-  }
-}
-```
+While typing aggregation commands directly in the search bar is not supported, you can apply field-specific aggregations through the visualization builder panel:
+
+1. Click the "Visualize" button after running your search
+2. Select the aggregation type (terms, range, date histogram, etc.)
+3. Choose the field to aggregate on (e.g., CPV, Value, Country)
 
 ## EU Contract Hub-Specific Features
 
 ### Procurement-Specific Fields
-- CPV code queries
-- NUTS code filtering
-- Contract nature filtering
-- Procurement procedure types
-- Value ranges
+The EU Contract Hub provides specialized fields for procurement analysis:
+
+* **CPV codes**: Search by Common Procurement Vocabulary codes: `CPV:33000000` (see [CPV field details](technical-fields))
+* **NUTS codes**: Filter by geographic region: `NUTS:FR1` (Paris region) (see [NUTS field details](technical-fields))
+* **Contract nature**: Filter by supplies, services, or works: `ContractNature:"Services"`
+* **Procurement procedures**: Target specific procedures: `ProcedureType:"Open"`
+* **Value thresholds**: Use value ranges: `Value:[139000 TO *]` (above EU threshold)
 
 ### Multi-language Support
-- Original language search
-- Translated content search
-- Cross-language matching
-- Language-specific analyzers
+The platform supports searches across multiple EU languages:
+
+* **Original language**: Search text in the document's original language: `OriginalTitle:"medicinische geräte"`
+* **Translated content**: Search English translations: `Title (Translation):"medical devices"`
+* **Cross-language matching**: The system automatically enhances searches with translations
 
 ### Geographic Queries
-- Country-based filtering
-- NUTS region queries
-- Geographic distance calculations
-- Regional aggregations
+Analyze procurement by location:
 
-## Query Best Practices
+* **Country filtering**: `Country:Spain` or `Country:(Spain OR Portugal)`
+* **NUTS regions**: `NUTS:DE1` finds contracts in Baden-Württemberg region
+* **Multiple regions**: `NUTS:(FR1 OR ES3)` for Paris region or Madrid region
+* **Regional aggregations**: Use visualization tools to analyze patterns by region
 
-### Performance Optimization
-1. Use filter context when exact matching
-2. Limit field selection
-3. Use appropriate query types
-4. Implement pagination
-5. Optimize aggregations
+For a complete reference of geographic fields, see the [Geographic Fields section](technical-fields).
 
-### Common Patterns
-1. Contract search by criteria
-2. Lot analysis
-3. Value-based filtering
-4. Date range analysis
-5. Geographic distribution
+## Common Patterns
+These query patterns are particularly useful for procurement analysis:
+
+1. **Contract search by criteria**: `"medical equipment" AND Value:>1000000 AND Country:DE`
+2. **Lot analysis**: `Lots.Title:pharmaceutical AND Lots.Value:>100000`
+3. **Value-based filtering**: `Value:[* TO 215000] AND ContractNature:"Supplies"`
+4. **Date range analysis**: `DispatchDate:[2023-01-01 TO 2023-12-31] AND CPV:33*`
+5. **Geographic distribution**: `ProcedureType:"Open" AND NUTS:FR*`
 
 ## Examples by Use Case
 
 ### 1. Basic Contract Search
-```json
-{
-  "query": {
-    "multi_match": {
-      "query": "medical equipment",
-      "fields": ["Title", "Description"]
-    }
-  }
-}
-```
+To find medical equipment contracts in the procurement database:
+
+> `"medical equipment"`
+
+This searches all fields for this phrase. To search only titles:
+
+> `Title:"medical equipment"`
 
 ### 2. Complex Procurement Analysis
-```json
-{
-  "query": {
-    "bool": {
-      "must": [
-        { "match": { "Contract Nature": "Supplies" } }
-      ],
-      "filter": [
-        { "term": { "Country": "DE" } },
-        { "range": { "Value": { "gte": 1000000 } } }
-      ]
-    }
-  },
-  "aggs": {
-    "by_cpv": {
-      "terms": {
-        "field": "CPV"
-      }
-    }
-  }
-}
-```
+To analyze high-value medical supply contracts in Germany:
+
+> `ContractNature:"Supplies" AND Country:DE AND Value:>1000000 AND CPV:33*`
+
+After running this search, use the visualization tools to analyze the distribution by CPV subcategory.
 
 ### 3. Lot-Based Analysis
-```json
-{
-  "query": {
-    "nested": {
-      "path": "Lots",
-      "query": {
-        "bool": {
-          "must": [
-            { "range": { "Lots.Value": { "gte": 50000 } } }
-          ]
-        }
-      }
-    }
-  }
-}
-```
+To find contracts with lots valued above €50,000:
+
+> `Lots.Value:>50000`
+
+This searches within the nested lot structure, identifying contracts with individual lots meeting this value criterion.
 
 ## Troubleshooting
 
 ### Common Issues
-- Query syntax errors
-- Field type mismatches
-- Missing field errors
-- Performance issues
-- Timeout errors
+When using DQL, you might encounter these common problems:
+
+* **Syntax errors**: Incorrect use of operators, quotes, or field names
+* **Field mismatches**: Searching in fields that don't contain the expected data type
+* **Missing results**: Overly restrictive queries filtering out relevant matches
+* **Performance issues**: Very broad queries returning too many results
+* **Zero results**: Errors in field names or search syntax
 
 ### Solutions
-- Validate JSON syntax
-- Check field mappings
-- Verify field existence
-- Optimize query structure
-- Use appropriate timeout settings
+Follow these steps to resolve search problems:
+
+* Check field names against the [Data Fields Reference](technical-fields) for correct spelling
+* Verify value formats (dates in YYYY-MM-DD format, numbers without currency symbols)
+* Use wildcards instead of exact matching when appropriate
+* Break complex queries into simpler parts to isolate issues
+* If searching for phrases with special characters, use quotes
 
 ## Dev-Tools Usage
 
 ### Query Testing
-1. Access Dev-Tools console
-2. Write and validate query
-3. Execute and check results
-4. Analyze performance
-5. Refine as needed
+For advanced users who need to test complex queries:
+
+1. Access the Dev-Tools console via the "Dev Tools" panel
+2. Write your query in the left panel using the complete JSON syntax
+3. Click the "Run" button to execute and see results in the right panel
+4. Analyze response structure and document matches
+5. Refine your query based on results
 
 ### Debugging Tools
-- Response analysis
-- Error messages
-- Performance metrics
-- Query explanation
-- Index statistics
+When troubleshooting complex searches, these tools can help:
+
+* **Request/response inspection**: View full API interactions
+* **Error messages**: Get detailed explanations of syntax issues
+* **Performance statistics**: See how long queries take to execute
+* **Query explanation**: Use the `explain` parameter to understand matching logic
+* **Index information**: Check mappings to confirm field types and properties
+
+For additional guidance on constructing specific queries for your procurement analysis needs, consult the [OpenSearch Query Syntax](opensearch-query-syntax) guide or contact the platform support team.
