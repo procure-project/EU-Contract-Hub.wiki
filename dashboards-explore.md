@@ -47,7 +47,7 @@ This dashboard serves three key purposes:
 >
 > 2. **Refine Using Field-Specific DQL Query**
 >    * Edit your query in the search bar to search specifically in the Contracting Authority Name field
->    * Use the DQL syntax: "Contracting_Authority_Name:\"Ministerio de Sanidad\""
+>    * Use the DQL syntax: `Contracting Authority.Name:"Ministerio de Sanidad"`
 >    * Press Enter to execute the refined search
 >    * Notice how results now only show contracts where this name appears specifically in the authority field
 >

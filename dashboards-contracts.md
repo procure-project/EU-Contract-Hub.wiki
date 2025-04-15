@@ -21,7 +21,7 @@ Key areas covered include:
 >     *   Apply the filter.
 >     *   *Tip*: Check the 'Contract Nature Distribution' donut chart – it should now only show the 'Services' segment, confirming your filter.
 > 2.  **Filter by Value & Analyze Routes**
->     *   Add a second filter using the filter panel: Select the contract 'Value' field, choose 'is between', and set a lower bound (e.g., 1,000,000 EUR) leaving the upper bound empty.
+>     *   Add a second filter using the filter panel: Select the 'Value' field, choose 'is between', and set a lower bound (e.g., 1,000,000 EUR) leaving the upper bound empty.
 >     *   Apply this filter.
 > 3.  **Analyze Procedures**
 >     *   Look at the 'Procurement Procedure Distribution' plots.

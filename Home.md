@@ -4,7 +4,7 @@
 
 ### What is EU Contract Hub?
 
-The EU Contract Hub is a digital tool and data framework designed to support the analysis of public procurement trends across the European Union, with a special focus on healthcare procurement. It provides interactive access to structured procurement data from sources like TED (Tenders Electronic Daily) and national portals.
+EU Contract Hub is a digital tool and data framework designed to support the analysis of public procurement trends across the European Union, with a special focus on healthcare procurement. It provides interactive access to structured procurement data from sources like TED (Tenders Electronic Daily) and national portals.
 
 ### Key Features
 
@@ -32,7 +32,7 @@ The EU Contract Hub serves:
 >### Step 2: Understanding the Interface
 >- The main navigation menu provides access to all dashboards
 >- Each dashboard focuses on specific aspects of procurement data
->- Help icons (?) provide contextual guidance
+>- The integrated text guide provide contextual guidance
 >- The search bar enables quick access to specific contracts
 >
 >### Step 3: Navigating the dashboard structure

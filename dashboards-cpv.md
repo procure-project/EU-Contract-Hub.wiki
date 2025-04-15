@@ -20,7 +20,7 @@ For detailed information about CPV codes and their structure, please refer to th
 >
 > 2. Set up the sustainability search
 >    * Click the search bar at the top of the dashboard
->    * Enter: `Description:"sustainability" OR "Description (Translation)":"sustainability"`
+>    * Enter: `Description:"sustainability" OR Description (Translation):"sustainability"`
 >    * Press Enter to apply the search
 >    * Notice how the Sun Chart updates to show matching contracts
 >

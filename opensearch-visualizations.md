@@ -74,7 +74,7 @@ Data tables present detailed information in rows and columns. They enable sortin
 
 > **Procurement Example:**  
 > To create a detailed view of high-value contracts:  
-> 1. Create a data table with columns: "Title", "Value", "Contracting Authority", "Country", "CPV Description"  
+> 1. Create a data table with columns: "Title", "Value", "Contracting Authority.Name", "Country", "CPV Description"  
 > 2. Add a filter for "Value" > 1,000,000  
 > 3. Sort by "Value" in descending order  
 > 4. Add sum of "Value" as a footer  

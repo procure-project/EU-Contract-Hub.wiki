@@ -52,7 +52,7 @@ Date filters help analyze procurement trends and timeframes.
   * Example: Contracts where publication date and award date are more than 30 days apart
 
 > To find contracts published in the first half of 2023:  
-> Field: `PublicationDate`  
+> Field: `Dispatch Date`  
 > Operator: `is between`  
 > Values: `2023-01-01` to `2023-06-30`
 
@@ -88,7 +88,7 @@ Nested filters target data within arrays of objects, such as contract lots.
 > Operator: `is greater than`  
 > Value: `500000`  
 > AND  
-> Field: `Lots.CPV`  
+> Field: `Lots.CPV Codes`  
 > Operator: `begins with`  
 > Value: `33600` (Pharmaceutical products)
 
@@ -103,9 +103,9 @@ Custom filters allow for specialized search criteria beyond standard options.
   * Example: Contracts where "medical" and "equipment" appear within 3 words of each other
 
 > To find contracts from authorities near Brussels:  
-> Field: `Authority.Location`  
-> Operator: `is within`  
-> Value: `{"lat":50.8503, "lon":4.3517, "distance":"50km"}`
+> Field: `Contracting Authority.Address.Territorial Unit (NUTS3)`  
+> Operator: `is`  
+> Value: `BE100` (Brussels region)
 
 ### Filter Management
 
@@ -113,9 +113,9 @@ Custom filters allow for specialized search criteria beyond standard options.
 Creating effective filters follows a consistent process:
 
 * **Field Selection**: Choose the appropriate field to filter on
-  * Core contract fields (e.g., Title, Value, PublicationDate)
-  * Category fields (e.g., CPV, ContractNature)
-  * Authority fields (e.g., Authority.Name, Authority.Country)
+  * Core contract fields (e.g., Title, Value, Dispatch Date)
+  * Category fields (e.g., CPV, Contract Nature)
+  * Authority fields (e.g., Contracting Authority.Name, Contracting Authority.Address.Country)
   * Lot fields (e.g., Lots.Title, Lots.Value)
 * **Operator Selection**: Choose the relationship between field and value
   * Equality operators (is, is not, is one of)
@@ -175,7 +175,7 @@ Filters can be shared with colleagues:
 > 4. Enter "France" as value  
 > 5. Click "Apply"  
 > 6. Click "Add filter" again  
-> 7. Select "HealthcareTrue" field  
+> 7. Select "Healthcare CPV" field  
 > 8. Choose "is" operator  
 > 9. Select "true" value  
 > 10. Click "Apply"
@@ -225,11 +225,11 @@ Filters can be shared with colleagues:
 >    - Operator: "is"  
 >    - Value: "Spain"  
 > 2. Add Date filter:  
->    - Field: "PublicationDate"  
+>    - Field: "Dispatch Date"  
 >    - Operator: "is between"  
 >    - Values: "2023-01-01" to "2023-12-31"  
 > 3. Add Healthcare filter:  
->    - Field: "HealthcareTrue"  
+>    - Field: "Healthcare CPV"  
 >    - Operator: "is"  
 >    - Value: "true"
 

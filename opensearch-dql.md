@@ -37,7 +37,7 @@ DQL supports several types of searches to accommodate different procurement anal
    Useful for filtering contracts by value ranges or date periods:
    
    > `Value:[100000 TO 500000]` finds contracts valued between €100,000 and €500,000  
-   > `DispatchDate:[2023-01-01 TO 2023-12-31]` finds contracts from 2023
+   > `Dispatch Date:[2023-01-01 TO 2023-12-31]` finds contracts from 2023
 
 ## Search Features
 
@@ -55,9 +55,9 @@ For procurement analysis involving financial values and timeframes:
 
 * **Greater/less than**: `Value:>1000000` for contracts over €1 million
 * **Between values**: `Value:[1000000 TO 5000000]` for contracts between €1-5 million
-* **Date formats**: Use ISO format (YYYY-MM-DD) for dates: `DispatchDate:2023-06-30`
-* **Date ranges**: `DispatchDate:[2023-01-01 TO 2023-06-30]` for contracts from first half of 2023
-* **Relative dates**: `DispatchDate:>now-6M` for contracts from the last 6 months
+* **Date formats**: Use ISO format (YYYY-MM-DD) for dates: `Dispatch Date:2023-06-30`
+* **Date ranges**: `Dispatch Date:[2023-01-01 TO 2023-06-30]` for contracts from first half of 2023
+* **Relative dates**: `Dispatch Date:>now-6M` for contracts from the last 6 months
 
 For all available numeric and date fields, check the [Data Fields Reference](technical-fields).
 
@@ -74,7 +74,7 @@ Combine search criteria to create targeted procurement queries:
 ### Compound Queries
 Create sophisticated searches by combining multiple conditions:
 
-> `Title:"hospital equipment" AND Country:FR AND DispatchDate:>2023-01-01`
+> `Title:"hospital equipment" AND Country:FR AND Dispatch Date:>2023-01-01`
 
 This finds French contracts related to hospital equipment published since January 2023.
 
@@ -100,15 +100,15 @@ While typing aggregation commands directly in the search bar is not supported, y
 The EU Contract Hub provides specialized fields for procurement analysis:
 
 * **CPV codes**: Search by Common Procurement Vocabulary codes: `CPV:33000000` (see [CPV field details](technical-fields))
-* **NUTS codes**: Filter by geographic region: `NUTS:FR1` (Paris region) (see [NUTS field details](technical-fields))
-* **Contract nature**: Filter by supplies, services, or works: `ContractNature:"Services"`
-* **Procurement procedures**: Target specific procedures: `ProcedureType:"Open"`
+* **NUTS codes**: Filter by geographic region: `Contracting Authority.Address.Territorial Unit (NUTS3):FR1` (Paris region) (see [NUTS field details](technical-fields))
+* **Contract nature**: Filter by supplies, services, or works: `Contract Nature:"Services"`
+* **Procurement procedures**: Target specific procedures: `Procurement Type:"Open"`
 * **Value thresholds**: Use value ranges: `Value:[139000 TO *]` (above EU threshold)
 
 ### Multi-language Support
 The platform supports searches across multiple EU languages:
 
-* **Original language**: Search text in the document's original language: `OriginalTitle:"medicinische geräte"`
+* **Original language**: Search text in the document's original language: `Title:"medicinische geräte"`
 * **Translated content**: Search English translations: `Title (Translation):"medical devices"`
 * **Cross-language matching**: The system automatically enhances searches with translations
 
@@ -116,8 +116,8 @@ The platform supports searches across multiple EU languages:
 Analyze procurement by location:
 
 * **Country filtering**: `Country:Spain` or `Country:(Spain OR Portugal)`
-* **NUTS regions**: `NUTS:DE1` finds contracts in Baden-Württemberg region
-* **Multiple regions**: `NUTS:(FR1 OR ES3)` for Paris region or Madrid region
+* **NUTS regions**: `Contracting Authority.Address.Territorial Unit (NUTS3):DE1` finds contracts in Baden-Württemberg region
+* **Multiple regions**: `Contracting Authority.Address.Territorial Unit (NUTS3):(FR1 OR ES3)` for Paris region or Madrid region
 * **Regional aggregations**: Use visualization tools to analyze patterns by region
 
 For a complete reference of geographic fields, see the [Geographic Fields section](technical-fields).
@@ -127,9 +127,9 @@ These query patterns are particularly useful for procurement analysis:
 
 1. **Contract search by criteria**: `"medical equipment" AND Value:>1000000 AND Country:DE`
 2. **Lot analysis**: `Lots.Title:pharmaceutical AND Lots.Value:>100000`
-3. **Value-based filtering**: `Value:[* TO 215000] AND ContractNature:"Supplies"`
-4. **Date range analysis**: `DispatchDate:[2023-01-01 TO 2023-12-31] AND CPV:33*`
-5. **Geographic distribution**: `ProcedureType:"Open" AND NUTS:FR*`
+3. **Value-based filtering**: `Value:[* TO 215000] AND Contract Nature:"Supplies"`
+4. **Date range analysis**: `Dispatch Date:[2023-01-01 TO 2023-12-31] AND CPV:33*`
+5. **Geographic distribution**: `Procurement Type:"Open" AND Contracting Authority.Address.Territorial Unit (NUTS3):FR*`
 
 ## Examples by Use Case
 
@@ -145,7 +145,7 @@ This searches all fields for this phrase. To search only titles:
 ### 2. Complex Procurement Analysis
 To analyze high-value medical supply contracts in Germany:
 
-> `ContractNature:"Supplies" AND Country:DE AND Value:>1000000 AND CPV:33*`
+> `Contract Nature:"Supplies" AND Country:DE AND Value:>1000000 AND CPV:33*`
 
 After running this search, use the visualization tools to analyze the distribution by CPV subcategory.
 
@@ -195,5 +195,161 @@ When troubleshooting complex searches, these tools can help:
 * **Performance statistics**: See how long queries take to execute
 * **Query explanation**: Use the `explain` parameter to understand matching logic
 * **Index information**: Check mappings to confirm field types and properties
+
+# Complete Syntax Dictionary
+
+### Field References
+- Simple field: `field_name`
+- Nested field: `parent.child`
+- Array element: `array_field.N`
+- Wildcard: `field*`
+
+### Value Types
+- Text: `"quoted string"`
+- Numbers: `42`, `3.14`
+- Dates: `2024-01-01`, `now-1d`
+- Boolean: `true`, `false`
+- Null: `null`
+
+### Operators
+#### Comparison
+- Equals: `:`
+- Greater than: `>`
+- Less than: `<`
+- Greater or equal: `>=`
+- Less or equal: `<=`
+- Not equal: `!:`
+
+#### Logical
+- AND: `AND`, `&&`
+- OR: `OR`, `||`
+- NOT: `NOT`, `!`
+
+#### Range
+- Inclusive: `[min TO max]`
+- Exclusive: `{min TO max}`
+- Mixed: `[min TO max}`
+
+### Special Characters
+- Wildcards: `?` (single), `*` (multiple)
+- Fuzzy: `~N` (where N is edit distance)
+- Proximity: `~N` (for phrases)
+- Boost: `^N`
+- Escape: `\`
+
+## Query Patterns
+
+### Text Matching
+```
+# Exact phrase
+"exact phrase"
+
+# Fuzzy match
+word~2
+
+# Proximity match
+"word1 word2"~5
+
+# Wildcard
+te?t
+test*
+```
+
+### Field-Specific Queries
+```
+# Single field
+field:value
+
+# Multiple values
+field:(value1 OR value2)
+
+# Nested field
+parent.child:value
+
+# Range
+numeric_field:[100 TO 200]
+date_field:[2024-01-01 TO 2024-12-31]
+```
+
+### Boolean Combinations
+```
+# AND combination
+field1:value1 AND field2:value2
+
+# OR combination
+field1:value1 OR field2:value2
+
+# NOT condition
+NOT field:value
+field1:value1 AND NOT field2:value2
+```
+
+### Grouping
+```
+# Simple grouping
+(field1:value1 OR field2:value2) AND field3:value3
+
+# Nested grouping
+((field1:value1 AND field2:value2) OR field3:value3)
+```
+
+## Special Query Types
+
+### Regular Expressions
+```
+field:/[0-9]{4}/
+field:/joh?n(ath[oa]n)/
+```
+
+### Exists Queries
+```
+_exists_:field_name
+NOT _exists_:field_name
+```
+
+### Null Checks
+```
+field:null
+field:*
+```
+
+## EU Contract Hub Field Syntax
+
+### Common Fields
+```
+# Contract identifiers
+reference_number:"2024-123456"
+title:"medical supplies"
+
+# Numeric values
+value:[1000000 TO 5000000]
+lots_count:>1
+
+# Dates
+dispatch_date:[2024-01-01 TO now]
+```
+
+### Nested Fields
+```
+# Lot information
+lots.title:"medical equipment"
+lots.value.amount:>50000
+
+# Contractor details
+contractors.name:"Company Ltd"
+contractors.address.country:"FR"
+```
+
+### Special Fields
+```
+# CPV codes
+cpv_code:/^331/
+cpv_division:33
+
+# Geographic
+nuts_code:"FR101"
+country:"FR"
+```
+
 
 For additional guidance on constructing specific queries for your procurement analysis needs, consult the [OpenSearch Query Syntax](opensearch-query-syntax) guide or contact the platform support team.
