@@ -1,100 +1,83 @@
 # EU Contract Hub Main Dashboard
 
 ## Introduction
-The EU Contract Hub provides comprehensive access to European public procurement data, with a special focus on healthcare contracts from 2017 to present. This main dashboard serves as your central command center for exploring contract data through interactive visualizations and detailed analytics.
+Welcome to the EU Contract Hub Main Dashboard, your comprehensive gateway to European public procurement data from 2017 to present. This dashboard provides real-time insights into EU public contracts, with a special focus on healthcare procurement.
 
-Key features include:
-- Real-time access to over 1.6 million contracts
-- Interactive visualizations of procurement patterns
-- Comprehensive filtering and data exploration tools
-- Integration with TED (Tenders Electronic Daily) data
+The Main Dashboard serves as your central command center, presenting key metrics, geographical distributions, and temporal trends of contract data. Through interactive visualizations powered by OpenSearch, you can explore contract volumes, values, and data sources across the European Union.
+
+For detailed guidance on specific features, visit our [Statistics Dashboard](dashboards-statistics) or [Contract Dashboard](dashboards-contracts) pages.
 
 ## Navigation Structure
 ### Main Navigation Menu
-The platform offers specialized dashboards for different aspects of procurement analysis:
+The EU Contract Hub offers several specialized dashboards, each focusing on different aspects of procurement data:
 
-- **Main Page**: Current dashboard showing overall metrics and trends
-- [CPV Dashboard](dashboards-cpv): Analysis of Common Procurement Vocabulary codes and categories
-- [Contract Dashboard](dashboards-contracts): Detailed contract analysis and procurement procedures
-- [Statistics Dashboard](dashboards-statistics): Economic and healthcare procurement indicators
-- [Lot Dashboard](dashboards-lots): Detailed analysis of contract lots and award criteria
-- **Country Cards** (Work in Progress): Country-specific procurement profiles
-- [Data Explorer](dashboards-explore): Advanced search and filtering interface
+- 🏠 **Main Page**: Current dashboard showing overall contract metrics and distributions
+- 📊 [CPV Dashboard](dashboards-cpv): Analysis of products and services through CPV code hierarchies
+- 📑 [Contract Dashboard](dashboards-contracts): Procurement regulations and techniques
+- 📈 [Statistics Dashboard](dashboards-statistics): Socioeconomic and healthcare indicators
+- 📦 [Lot Dashboard](dashboards-lots): Detailed lot analysis and award criteria
+- 🌍 **Country Cards** (Work in Progress): Country-specific procurement profiles
+- 🔎 [Data Explorer](dashboards-explore): Detailed contract search and analysis tool
 
 ## Dashboard Components
 ### Key Metrics Panel
-The dashboard header displays critical procurement indicators:
+The dashboard header presents three essential metrics:
 
-- **Total Contracts**: Currently tracking 1.696 million contracts
-- **Total Monetary Value**: 10.411 trillion EUR in procurement value
-- **Latest Contract Date**: Most recent contract publication date
+- **Total Contracts**: Currently tracking 1.696 million contracts across the EU
+- **Total Monetary Value**: Aggregated value of 10.411 trillion EUR
+- **Latest Contract**: Most recent contract date (updated daily)
 
 ### Interactive Map
-The geographic visualization provides:
 
-- Color-coded representation of contract volumes by country
-- Interactive country selection for regional filtering
-- Four data range categories from 1,105 to 254,670 contracts
-- Click-through capability to filter all dashboard components by country
+| Plot ID / Name | Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+|----------------|-------------|------------------------------------------|----------------|-------|
+| eu_contract_map | Choropleth map showing contract distribution across EU member states | Color: Contract volume per country<br>Shape: Country boundaries | Hover: Shows country name and exact contract count<br>Click: Filters all dashboard components to selected country<br>Double-click: Resets filter | Data ranges:<br>1,105 - 64,496<br>64,496 - 127,887<br>127,887 - 191,279<br>191,279 - 254,670 |
 
 ### Data Sources Visualization
-Track procurement data sources through:
 
-- Time-series area plot showing data volume trends
-- Color-coded source types:
-  - Legacy XML and CSV formats
-  - EForms (new format since mid-2023)
-  - Combined format periods
-- Interactive timeline selection for temporal analysis
+| Plot ID / Name | Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+|----------------|-------------|------------------------------------------|----------------|-------|
+| source_timeline | Stacked area chart showing evolution of data sources over time | X: Timeline (2017-present)<br>Y: Contract volume<br>Color: Data format type | Hover: Shows date and volume by format<br>Click: Filters by format type<br>Drag: Select time range<br>Legend: Toggle visibility | Format types:<br>- Legacy XML + CSV<br>- Legacy XML only<br>- EForms + CSV<br>- EForms only |
 
 ### Contract Value Analysis
 #### Linear Distribution
-Understand the monetary spread of contracts through:
 
-- Histogram with logarithmic y-axis scaling
-- Clear visualization of high-value contract clusters
-- Distribution patterns across value ranges
-- Identification of procurement value concentrations
+| Plot ID / Name | Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+|----------------|-------------|------------------------------------------|----------------|-------|
+| value_hist_linear | Histogram showing distribution of contract values | X: Contract value ranges (EUR)<br>Y: Contract count (log scale) | Hover: Shows range and count<br>Click: Filters to value range<br>Brush: Select multiple ranges | Emphasizes high-value contracts<br>Y-axis uses log scale for better visibility |
 
 #### Logarithmic Distribution
-Analyze contract value patterns using:
 
-- Logarithmic x-axis histogram for better value range visibility
-- Distribution across contract values from 100 EUR to 100 billion EUR
-- Filtered view excluding extreme outliers
-- Clear visualization of typical contract value ranges
+| Plot ID / Name | Description | Encoding (X / Y / Color / Size / Shape) | Interactivity | Notes |
+|----------------|-------------|------------------------------------------|----------------|-------|
+| value_hist_log | Histogram showing contract value distribution with logarithmic scale | X: Log₁₀(contract value)<br>Y: Contract count | Hover: Shows value range and count<br>Click: Filters to value range<br>Brush: Select multiple ranges | Value range: 100 EUR to 10¹¹ EUR<br>Excludes outliers below 100 EUR |
 
 ## Interactive Features
 ### Filtering System
-Leverage powerful data filtering through:
+All visualizations support cross-filtering through the following mechanisms:
 
-- Direct interaction with visualizations
-- Top-left filter management panel
-- Combined filter applications across components
-- Easy filter removal and modification
+- Direct clicks on visualizations
+- Drag selections for time ranges
+- Filter management panel in top-left corner
+- Cross-filtering between all dashboard components
 
 ### Data Exploration
-Maximize your analysis using:
+Each visualization supports:
 
-- Interactive selection tools in all visualizations
-- Integrated guide system for each component
-- Dynamic filter updates across the dashboard
-- Cross-component data synchronization
+- Hover tooltips with detailed information
+- Click interactions for filtering
+- Reset options to clear selections
+- Detailed guides accessible via info icons
 
 ## Technical Specifications
 ### Data Sources
-The dashboard integrates:
-
-- TED (Tenders Electronic Daily) as primary data source
-- Transition from Legacy XML to EForms format
-- Regular updates following TED publication schedule
+- Primary source: [Tenders Electronic Daily (TED)](https://ted.europa.eu)
+- Daily updates from official EU procurement notices
+- Multiple data format support (XML, CSV, EForms)
 
 ### Data Quality Notes
-Important considerations include:
+- Contract volumes vary by country due to national reporting requirements
+- Data completeness depends on national procurement practices
+- Value thresholds for mandatory reporting vary by [procurement type](procurement-types)
 
-- Regional variations in data completeness
-- Impact of national procurement regulations
-- Data quality variations across member states
-- Standardization efforts and format transitions
-
-For detailed guidance on using specific dashboard features, please refer to our [OpenSearch guide](opensearch-interactive).
+For detailed technical information, consult our [Technical Data Guide](technical-data).
