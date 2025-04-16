@@ -1,4 +1,4 @@
-# Repository Structure Documentation
+# Deployment Guide
 
 ## Overview
 The EU Contract Hub GitHub repository contains all code, configuration, and documentation required to deploy and maintain the public procurement data platform. This document provides a technical overview of the repository structure, with detailed descriptions of the pipeline scripts and deployment instructions.

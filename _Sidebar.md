@@ -32,8 +32,8 @@
 - [NUTS Guide](procurement-nuts-codes)
 
 ## Technical Reference
-- [Technical Data](technical-data)
-- [Data Index Field](technical-fields)
-- [Data Ingestion and Processing](technical-pipeline)
+- [Data Sources](technical-data)
+- [Indexed Fields](technical-fields)
+- [Pipeline Reference](technical-pipeline)
 - [System Architecture](technical-architecture)
 - [Deployment Guide](technical-repository)

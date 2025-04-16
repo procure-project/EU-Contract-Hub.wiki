@@ -5,7 +5,7 @@ This glossary provides definitions for key terms used throughout the EU Contract
 
 ### Aggregation
 _Definition_: Process of analyzing and summarizing data to produce statistical results or metrics.  
-_See also_: [[opensearch-aggregations]]
+
 
 ### Area Chart
 _Definition_: Visualization showing trends over time with filled areas, useful for cumulative or comparative analysis.  
@@ -189,7 +189,6 @@ _See also_: [Data Pipeline Overview](technical-pipeline.md)
 
 ### Query
 _Definition_: Search request to retrieve specific procurement data matching given criteria.  
-_See also_: [OpenSearch Query Syntax](opensearch-query-syntax.md)
 
 ### Radial Partition Chart
 _Definition_: Hierarchical visualization showing relationships in a circular layout.  
@@ -197,11 +196,11 @@ _See also_: [CPV Dashboard Guide](dashboards-cpv.md)
 
 ### Range Query
 _Definition_: Search query that matches numeric or date values within a specified range.  
-_See also_: [OpenSearch Query Syntax](opensearch-query-syntax.md)
+_See also_: [OpenSearch Query Syntax](opensearch-dql.md)
 
 ### Regular Expression
 _Definition_: Pattern-matching syntax for complex text search operations.  
-_See also_: [OpenSearch Query Syntax](opensearch-query-syntax.md)
+_See also_: [OpenSearch Query Syntax](opensearch-dql.md)
 
 ### Restricted Procedure
 _Definition_: Two-stage procurement procedure where only invited economic operators may submit tenders following a selection process.  
