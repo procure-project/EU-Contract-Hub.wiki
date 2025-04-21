@@ -26,34 +26,33 @@ The EU Contract Hub serves:
 ## Your First Analysis
 
 ### Step 1: How to access the platform
->1. Visit [procure.linkeddata.es](https://procure.linkeddata.es)
->2. No registration required - the platform is open access
->
->### Step 2: Understanding the Interface
->- The main navigation menu provides access to all dashboards
->- Each dashboard focuses on specific aspects of procurement data
->- The integrated text guide provide contextual guidance
->- The search bar enables quick access to specific contracts
->
->### Step 3: Navigating the dashboard structure
->The platform offers specialized dashboards for different analyses:
->- [Main Dashboard](dashboards-main) for overview and quick insights
->- [Contract Dashboard](dashboards-contracts) for procurement procedures
->- [Statistics Dashboard](dashboards-statistics) for trend analysis
->- [CPV Dashboard](dashboards-cpv) for category analysis
->- [Lot Dashboard](dashboards-lots) for lot-level details
->
->### Step 4: Running Your First Search
->1. Use the search bar at the top of any dashboard
->2. Apply filters to narrow down results
->3. Select visualization type from available options
->4. Interact with charts to drill down into details
->
->### Step 5: Interpreting Results
->- Hover over visualizations for detailed information
->- Use the export options to download data
->- Check the [glossary](glossary) for unfamiliar terms
->- Consult dashboard-specific guides for detailed interpretation
+1. Visit [procure.linkeddata.es](https://procure.linkeddata.es)
+2. No registration required - the platform is open access
+
+### Step 2: Understanding the Interface
+1. The main navigation menu provides access to all dashboards
+2. Each dashboard focuses on specific aspects of procurement data
+3. The integrated text guide provide contextual guidance
+4. The search bar enables quick access to specific contracts
+
+### Step 3: Navigating the dashboard structure
+1. [Main Dashboard](dashboards-main) for overview and quick insights
+2. [Contract Dashboard](dashboards-contracts) for procurement procedures
+3. [Statistics Dashboard](dashboards-statistics) for trend analysis
+4. [CPV Dashboard](dashboards-cpv) for category analysis
+5. [Lot Dashboard](dashboards-lots) for lot-level details
+
+### Step 4: Running Your First Search
+1. Use the search bar at the top of any dashboard
+2. Apply filters to narrow down results
+3. Select visualization type from available options
+4. Interact with charts to drill down into details
+
+### Step 5: Interpreting Results
+1. Hover over visualizations for detailed information
+2. Use the export options to download data
+3. Check the [glossary](glossary) for unfamiliar terms
+4. Consult dashboard-specific guides for detailed interpretation
 
 
 ## Next Steps
